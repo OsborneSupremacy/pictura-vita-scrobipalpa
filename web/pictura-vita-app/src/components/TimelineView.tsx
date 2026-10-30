@@ -23,6 +23,7 @@ import { EpisodeDialog, type EpisodeDialogMode } from './EpisodeDialog';
 import { ExportDialog } from './ExportDialog';
 import { FilterControls } from './FilterControls';
 import { ZoomDialog } from './ZoomDialog';
+import { ZoomMenu } from './ZoomMenu';
 
 interface Props {
   timeline: ApiTimeline;
@@ -197,6 +198,17 @@ export function TimelineView({
     setSelected(null);
   };
 
+  // Choosing the whole timeline is a reset, not a zoom to a window that happens to match
+  // it: leaving the zoom set would strand a "Reset zoom" that does nothing.
+  const applyWindow = ({ floor, ceiling }: Window) => {
+    if (floor === bounds.floor && ceiling === bounds.ceiling) {
+      setZoom(null);
+      setSelected(null);
+    } else {
+      onZoom(floor, ceiling);
+    }
+  };
+
   return (
     <div className="timeline" ref={container}>
       <div className="toolbar">
@@ -221,9 +233,11 @@ export function TimelineView({
           onConfidentialityChange={setMaxConfidentiality}
         />
 
-        <button type="button" onClick={() => setZoomDialogOpen(true)}>
-          Zoom to dates…
-        </button>
+        <ZoomMenu
+          bounds={bounds}
+          onChoose={applyWindow}
+          onCustom={() => setZoomDialogOpen(true)}
+        />
 
         {zoom && (
           <button type="button" onClick={() => setZoom(null)}>
@@ -307,15 +321,8 @@ export function TimelineView({
         <ZoomDialog
           bounds={bounds}
           current={window}
-          onApply={({ floor, ceiling }) => {
-            // Choosing the whole timeline is a reset, not a zoom to a window that happens
-            // to match it: leaving the zoom set would strand a "Reset zoom" that does nothing.
-            if (floor === bounds.floor && ceiling === bounds.ceiling) {
-              setZoom(null);
-              setSelected(null);
-            } else {
-              onZoom(floor, ceiling);
-            }
+          onApply={chosen => {
+            applyWindow(chosen);
             setZoomDialogOpen(false);
           }}
           onClose={() => setZoomDialogOpen(false)}

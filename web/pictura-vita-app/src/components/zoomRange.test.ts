@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { toZoomDraft, toZoomWindow, zoomProblem } from './zoomRange';
+import { toZoomDraft, toZoomWindow, zoomPresets, zoomProblem } from './zoomRange';
 import { toDayNumber, toIso } from '../layout';
 
 const bounds = { floor: toDayNumber('1980-01-01'), ceiling: toDayNumber('2020-12-31') };
@@ -62,5 +62,42 @@ describe('toZoomWindow', () => {
   it('never returns an inverted window', () => {
     const window = toZoomWindow({ start: '2000-01-02', end: '2000-01-01' }, bounds);
     expect(window.ceiling).toBe(window.floor);
+  });
+});
+
+describe('zoomPresets', () => {
+  it('offers every preset a long timeline can cover', () => {
+    expect(zoomPresets(bounds).map(preset => preset.label)).toEqual([
+      'Past year',
+      'Past 5 years',
+      'Past 10 years',
+      'Past 20 years'
+    ]);
+  });
+
+  it('ends each window at the timeline, not at today', () => {
+    for (const preset of zoomPresets(bounds)) {
+      expect(toIso(preset.window.ceiling)).toBe('2020-12-31');
+    }
+  });
+
+  it('spans exactly the years it names', () => {
+    const floors = zoomPresets(bounds).map(preset => toIso(preset.window.floor));
+    expect(floors).toEqual(['2020-01-01', '2016-01-01', '2011-01-01', '2001-01-01']);
+  });
+
+  it('drops the presets a shorter timeline cannot cover', () => {
+    const short = { floor: toDayNumber('2014-06-01'), ceiling: toDayNumber('2020-12-31') };
+    expect(zoomPresets(short).map(preset => preset.years)).toEqual([1, 5]);
+  });
+
+  it('offers nothing for a timeline shorter than a year', () => {
+    const tiny = { floor: toDayNumber('2020-06-01'), ceiling: toDayNumber('2020-12-31') };
+    expect(zoomPresets(tiny)).toEqual([]);
+  });
+
+  it('drops a preset that would only be the whole timeline again', () => {
+    const exact = { floor: toDayNumber('2020-01-01'), ceiling: toDayNumber('2020-12-31') };
+    expect(zoomPresets(exact)).toEqual([]);
   });
 });
