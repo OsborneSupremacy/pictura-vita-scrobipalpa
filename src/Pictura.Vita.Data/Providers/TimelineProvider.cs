@@ -31,8 +31,23 @@ public class TimelineProvider
     /// </summary>
     private readonly ConcurrentDictionary<Guid, CachedSummary> _summaries = new();
 
-    public TimelineProvider(TimelineFileStore store) =>
+    /// <summary>
+    /// What "today" is, for the rule that only an ongoing timeline may hold future dates.
+    /// Read per call rather than captured, since the provider lives as long as the process.
+    /// </summary>
+    private readonly TimeProvider _timeProvider;
+
+    public TimelineProvider(TimelineFileStore store) : this(store, TimeProvider.System)
+    {
+    }
+
+    public TimelineProvider(TimelineFileStore store, TimeProvider timeProvider)
+    {
         _store = store ?? throw new ArgumentNullException(nameof(store));
+        _timeProvider = timeProvider ?? throw new ArgumentNullException(nameof(timeProvider));
+    }
+
+    private DateOnly Today => DateOnly.FromDateTime(_timeProvider.GetLocalNow().DateTime);
 
     /// <summary>Where the timelines live. Exposed so the API can log it at startup.</summary>
     public TimelineFileStore Store => _store;
@@ -149,7 +164,19 @@ public class TimelineProvider
         CancellationToken cancellationToken = default) =>
         _store.MutateAsync(
             request.TimelineId,
-            timeline => timeline with { TimelineInfo = request.TimelineInfo },
+            timeline =>
+            {
+                // Checked here, under the timeline's lock, rather than in the validator: it
+                // depends on the episodes, which another request could be changing.
+                var outside = timeline.Episodes
+                    .Where(episode => !request.TimelineInfo.Contains(episode))
+                    .ToList();
+
+                if (outside.Count > 0)
+                    return new EpisodesOutsideTimelineException(request.TimelineInfo, outside);
+
+                return timeline with { TimelineInfo = request.TimelineInfo };
+            },
             cancellationToken);
 
     /// <summary>
@@ -316,7 +343,17 @@ public class TimelineProvider
 
         var inserted = await _store.MutateAsync(
             request.TimelineId,
-            timeline => timeline with { Episodes = [.. timeline.Episodes, newEpisode] },
+            timeline =>
+            {
+                // Checked under the lock, against the timeline as it stands now: the bounds
+                // could be changing in another request.
+                var admitted = EpisodeOutsideTimelineException.Check(
+                    timeline.TimelineInfo, newEpisode, Today);
+
+                return admitted.IsFaulted
+                    ? admitted.Exception
+                    : timeline with { Episodes = [.. timeline.Episodes, newEpisode] };
+            },
             cancellationToken);
 
         return inserted.IsFaulted ? inserted.Exception : newEpisode;
@@ -358,6 +395,9 @@ public class TimelineProvider
                 Indefinite = request.Episode.Indefinite,
                 CategoryIds = request.Episode.CategoryIds
             };
+
+            var admitted = EpisodeOutsideTimelineException.Check(timeline.TimelineInfo, updated, Today);
+            if (admitted.IsFaulted) return admitted.Exception;
 
             return timeline with
             {

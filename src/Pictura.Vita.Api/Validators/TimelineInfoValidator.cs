@@ -35,6 +35,12 @@ internal class TimelineInfoValidator : AbstractValidator<TimelineInfo>
             .NotEqual(DateOnly.MaxValue)
             .When(x => !x.Ongoing)
             .WithMessage("A timeline that is not ongoing must have a real end date.");
+        // Only an ongoing timeline may hold future dates. Without this, a fixed end set a
+        // year ahead would let future episodes in through the bounds check.
+        RuleFor(x => x.End)
+            .Must(end => end <= Today())
+            .When(x => !x.Ongoing && x.End != DateOnly.MaxValue)
+            .WithMessage("Only an ongoing timeline can end in the future. Mark it as ongoing instead.");
         RuleFor(x => x)
             .Must(BeWithinTheMaximumSpan)
             // The rule is over the whole record, which would otherwise report against an
@@ -51,9 +57,9 @@ internal class TimelineInfoValidator : AbstractValidator<TimelineInfo>
     /// <see cref="TimelineInfo.End"/> would make every one of them eight thousand years wide.
     /// </summary>
     private DateOnly DrawnEnd(TimelineInfo info) =>
-        info.Ongoing || info.End == DateOnly.MaxValue
-            ? DateOnly.FromDateTime(_timeProvider.GetLocalNow().DateTime)
-            : info.End;
+        info.Ongoing || info.End == DateOnly.MaxValue ? Today() : info.End;
+
+    private DateOnly Today() => DateOnly.FromDateTime(_timeProvider.GetLocalNow().DateTime);
 
     /// <summary>
     /// Whole years covered, counted as elapsed anniversaries of the start rather than as a

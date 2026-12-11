@@ -90,7 +90,8 @@ if (!Directory.Exists(timelinesRoot))
 // All three stores are handed the same root and derive their paths from the timeline id, which
 // is what keeps a timeline one portable folder rather than three configurable ones.
 var timelineStore = new TimelineFileStore(timelinesRoot, app.Logger);
-var timelineProvider = new TimelineProvider(timelineStore);
+var timelineProvider = new TimelineProvider(
+    timelineStore, app.Services.GetRequiredService<TimeProvider>());
 var randomTimelineProvider = new RandomTimelineProvider();
 var imageStore = ImageStore.Create(timelinesRoot);
 var narrativeStore = NarrativeStore.Create(timelinesRoot);
@@ -443,6 +444,10 @@ app.Run();
 static IResult Faulted(Exception exception) => exception switch
 {
     KeyNotFoundException => Results.NotFound(),
+    EpisodesOutsideTimelineException => Results.ValidationProblem(
+        new Dictionary<string, string[]> { ["TimelineInfo"] = [exception.Message] }),
+    EpisodeOutsideTimelineException => Results.ValidationProblem(
+        new Dictionary<string, string[]> { ["Episode"] = [exception.Message] }),
     InvalidDataException => Results.Problem(
         exception.Message,
         title: "That timeline's file on disk is not valid",

@@ -1,6 +1,7 @@
 using AutoFixture;
 using FluentAssertions;
 using Pictura.Vita.Data.Integration.Tests.Fixtures;
+using Pictura.Vita.Data;
 using Pictura.Vita.Data.Providers;
 using Pictura.Vita.Domain;
 using Pictura.Vita.Messaging;
@@ -108,17 +109,25 @@ public class TimelineProviderTests : IClassFixture<TimelineStoreFixture>
         // arrange
         var timelineIn = (await _fixture.GetTimelinesAsync()).First();
 
+        // Random bounds would cut the timeline's own episodes out, which is refused. These
+        // hold anything, as the seeded ones do: the timeline is shared with the other tests,
+        // and narrower bounds would refuse the random episodes they insert.
         var updatedTimeline = timelineIn with
         {
             TimelineInfo = _fixture
                 .AutoFixture
-                .Create<TimelineInfo>()
+                .Create<TimelineInfo>() with
+                {
+                    Start = DateOnly.MinValue,
+                    End = DateOnly.MaxValue,
+                    Ongoing = true
+                }
         };
 
         var sut = new TimelineProvider(_fixture.Store);
 
         // act
-        await sut.UpdateTimelineInfoAsync(new UpdateTimelineInfoRequest
+        var result = await sut.UpdateTimelineInfoAsync(new UpdateTimelineInfoRequest
         {
             TimelineId = timelineIn.TimelineId,
             TimelineInfo = updatedTimeline.TimelineInfo
@@ -127,7 +136,58 @@ public class TimelineProviderTests : IClassFixture<TimelineStoreFixture>
         var timelineOut = (await sut.GetAsync(timelineIn.TimelineId)).Value;
 
         // assert
+        result.IsSuccess.Should().BeTrue();
         timelineOut.Should().BeEquivalentTo(updatedTimeline);
+    }
+
+    [Fact]
+    public async Task UpdateTimelineInfoAsync_GivenStartAfterAnEpisode_RefusesAndChangesNothing()
+    {
+        // arrange
+        var timelineIn = (await _fixture.GetTimelinesAsync()).First();
+        var earliest = timelineIn.Episodes.Min(e => e.Start);
+        var sut = new TimelineProvider(_fixture.Store);
+
+        // act
+        var result = await sut.UpdateTimelineInfoAsync(new UpdateTimelineInfoRequest
+        {
+            TimelineId = timelineIn.TimelineId,
+            TimelineInfo = timelineIn.TimelineInfo with { Start = earliest.AddDays(1) }
+        });
+
+        // assert
+        result.IsFaulted.Should().BeTrue();
+        result.Exception.Should().BeOfType<EpisodesOutsideTimelineException>()
+            .Which.Message.Should().Contain($"start on or before {earliest:yyyy-MM-dd}");
+        (await sut.GetAsync(timelineIn.TimelineId)).Value.TimelineInfo
+            .Should().BeEquivalentTo(timelineIn.TimelineInfo);
+    }
+
+    [Fact]
+    public async Task UpdateTimelineInfoAsync_GivenEndBeforeAnEpisode_RefusesAndChangesNothing()
+    {
+        // arrange
+        var timelineIn = (await _fixture.GetTimelinesAsync()).First();
+        var latest = timelineIn.Episodes.Where(e => !e.Indefinite).Max(e => e.End);
+        var sut = new TimelineProvider(_fixture.Store);
+
+        // act
+        var result = await sut.UpdateTimelineInfoAsync(new UpdateTimelineInfoRequest
+        {
+            TimelineId = timelineIn.TimelineId,
+            TimelineInfo = timelineIn.TimelineInfo with
+            {
+                Start = timelineIn.Episodes.Min(e => e.Start),
+                End = latest.AddDays(-1),
+                Ongoing = false
+            }
+        });
+
+        // assert
+        result.IsFaulted.Should().BeTrue();
+        result.Exception.Should().BeOfType<EpisodesOutsideTimelineException>();
+        (await sut.GetAsync(timelineIn.TimelineId)).Value.TimelineInfo
+            .Should().BeEquivalentTo(timelineIn.TimelineInfo);
     }
 
     [Fact]

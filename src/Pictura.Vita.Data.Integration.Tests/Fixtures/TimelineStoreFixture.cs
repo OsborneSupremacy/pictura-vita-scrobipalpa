@@ -57,8 +57,21 @@ public class TimelineStoreFixture : IDisposable
 
         Store = new TimelineFileStore(_root);
 
-        foreach (var timeline in AutoFixture.CreateMany<Timeline>(SeededTimelines))
+        foreach (var random in AutoFixture.CreateMany<Timeline>(SeededTimelines))
         {
+            // Episodes must fall inside their timeline, and only an ongoing timeline may hold
+            // future dates. Random bounds would break both, and so would refuse every episode
+            // a test inserts with random dates; these bounds hold anything.
+            var timeline = random with
+            {
+                TimelineInfo = random.TimelineInfo with
+                {
+                    Start = DateOnly.MinValue,
+                    End = DateOnly.MaxValue,
+                    Ongoing = true
+                }
+            };
+
             var written = Store.WriteAsync(timeline).GetAwaiter().GetResult();
 
             if (written.IsFaulted) throw written.Exception;

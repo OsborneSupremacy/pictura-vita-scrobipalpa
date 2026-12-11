@@ -1,8 +1,15 @@
 import { useEffect, useRef, useState, type DragEvent } from 'react';
 import { api, fetchNarrative, imageUrl, saveNarrative, uploadImage } from '../api/client';
-import { Confidentiality, EpisodeType, type ApiEpisode, type ApiTimeline } from '../api/types';
+import {
+  Confidentiality,
+  EpisodeType,
+  type ApiEpisode,
+  type ApiTimeline,
+  type ApiTimelineInfo
+} from '../api/types';
 import { MAX_DATE_ISO, toIso, type DayNumber } from '../layout';
 import { countWords, renderNarrative } from '../markdown/narrative';
+import { clampIntoTimeline, episodeProblem } from './timelineBounds';
 
 /**
  * Adding and editing differ only in where the draft starts and which call saves it, so
@@ -85,8 +92,11 @@ const fromEpisode = (episode: ApiEpisode): Draft => ({
   categoryIds: [...episode.categoryIds]
 });
 
-/** A new episode starts as an incident, today, inheriting its category's visibility. */
-const blankDraft = (categoryIds: string[], today: DayNumber): Draft => ({
+/**
+ * A new episode starts as an incident, today, inheriting its category's visibility. "Today"
+ * is moved inside the timeline when it falls outside, as it does on one that has ended.
+ */
+const blankDraft = (categoryIds: string[], day: string): Draft => ({
   title: '',
   subtitle: '',
   description: '',
@@ -95,15 +105,17 @@ const blankDraft = (categoryIds: string[], today: DayNumber): Draft => ({
   imageName: '',
   narrativeName: '',
   episodeType: EpisodeType.Incident,
-  start: toIso(today),
-  end: toIso(today),
+  start: day,
+  end: day,
   indefinite: false,
   confidentiality: Confidentiality.Inherit,
   categoryIds: [...categoryIds]
 });
 
-const toDraft = (mode: EpisodeDialogMode, today: DayNumber): Draft =>
-  mode.kind === 'edit' ? fromEpisode(mode.episode) : blankDraft(mode.categoryIds, today);
+const toDraft = (mode: EpisodeDialogMode, info: ApiTimelineInfo, today: DayNumber): Draft =>
+  mode.kind === 'edit'
+    ? fromEpisode(mode.episode)
+    : blankDraft(mode.categoryIds, clampIntoTimeline(info, toIso(today)));
 
 /**
  * What to say under the image field.
@@ -167,22 +179,26 @@ function describeNarrative(
   };
 }
 
-function problemWith(draft: Draft): string | null {
+function problemWith(draft: Draft, info: ApiTimelineInfo, today: string): string | null {
   if (!draft.title.trim()) return 'Give the episode a title.';
   if (draft.categoryIds.length === 0) return 'Choose at least one category.';
 
   // An incident is one day, so its end date is not the user's to give: `start` carries it.
   if (draft.episodeType === EpisodeType.Incident) {
-    return draft.start ? null : 'Give the date it happened.';
+    if (!draft.start) return 'Give the date it happened.';
+    return episodeProblem(info, { start: draft.start, end: draft.start, indefinite: false }, today);
   }
 
   if (!draft.start) return 'Give a start date.';
-  if (draft.indefinite) return null;
-  if (!draft.end) return 'Give an end date, or mark the episode as ongoing.';
-  // Equal dates would make it an incident, which is the other choice above rather than a
-  // shape an era is allowed to take.
-  if (draft.end <= draft.start) return 'An era runs over at least two days — end it after it starts.';
-  return null;
+  if (!draft.indefinite) {
+    if (!draft.end) return 'Give an end date, or mark the episode as ongoing.';
+    // Equal dates would make it an incident, which is the other choice above rather than a
+    // shape an era is allowed to take.
+    if (draft.end <= draft.start) return 'An era runs over at least two days — end it after it starts.';
+  }
+
+  // Outside the timeline it would be drawn nowhere, and so could not be clicked to edit.
+  return episodeProblem(info, draft, today);
 }
 
 export function EpisodeDialog({
@@ -197,7 +213,7 @@ export function EpisodeDialog({
   onClose
 }: Props) {
   const dialog = useRef<HTMLDialogElement>(null);
-  const [draft, setDraft] = useState<Draft>(() => toDraft(mode, today));
+  const [draft, setDraft] = useState<Draft>(() => toDraft(mode, timeline.timelineInfo, today));
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState<string | null>(null);
   // Deleting is irreversible, so it takes a second, deliberate click.
@@ -361,7 +377,7 @@ export function EpisodeDialog({
         : [...current.categoryIds, categoryId]
     }));
 
-  const problem = problemWith(draft);
+  const problem = problemWith(draft, timeline.timelineInfo, toIso(today));
 
   const save = async () => {
     if (problem) {

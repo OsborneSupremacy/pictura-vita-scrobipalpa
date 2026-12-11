@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { api } from '../api/client';
-import { SubjectType, type ApiTimeline, type ApiTimelineInfo } from '../api/types';
+import { SubjectType, type ApiEpisode, type ApiTimeline, type ApiTimelineInfo } from '../api/types';
+import { boundsProblem } from './timelineBounds';
 import type { DayNumber, Window } from '../layout';
 import {
   MAX_DATE_ISO,
@@ -176,15 +177,25 @@ function draftWindow(draft: Draft, today: DayNumber): Window | null {
  * Catches what the server cannot report usefully: a blank date serializes as "" and fails
  * JSON binding with an opaque message, long before any validator sees it.
  */
-function problemWith(draft: Draft, today: DayNumber): string | null {
+function problemWith(draft: Draft, today: DayNumber, episodes: readonly ApiEpisode[]): string | null {
   if (!draft.title.trim()) return 'Give the timeline a title.';
   if (!draft.start) return 'Give the timeline a start date.';
   if (!draft.ongoing && !draft.end) return 'Give an end date, or mark the timeline as ongoing.';
   if (!draft.ongoing && draft.end < draft.start) return 'The end date is before the start date.';
+  // Only an ongoing timeline may hold future dates; a fixed end ahead of today would let
+  // future episodes in through the bounds check.
+  if (!draft.ongoing && draft.end > toIso(today)) {
+    return 'Only an ongoing timeline can end in the future. Mark it as ongoing instead.';
+  }
 
   const range = draftWindow(draft, today);
   const span = range && spanProblem(range.floor, range.ceiling);
   if (span) return span;
+
+  // Bounds that cut an episode out would hide it, and a hidden episode cannot be clicked to
+  // edit. The server refuses these too; checking here says so before the save, not after.
+  const outside = boundsProblem(draft, episodes);
+  if (outside) return `${outside} Use “Fit to episodes” to cover them all.`;
 
   if (draft.subjectType === SubjectType.Person) {
     if (!draft.name.trim()) return 'Give the person a name.';
@@ -227,7 +238,8 @@ export function TimelineInfoDialog({ mode, today, onSaved, onClose }: Props) {
     if (mode.kind !== 'edit') return;
 
     const { floor, ceiling } = deriveWindow(mode.timeline.episodes.map(toLayoutEpisode), today);
-    const anyOngoing = mode.timeline.episodes.some(episode => episode.indefinite);
+    // Episodes that run past today can only be held by an ongoing timeline.
+    const anyOngoing = mode.timeline.episodes.some(episode => episode.indefinite) || ceiling > today;
 
     setDraft(current => ({
       ...current,
@@ -237,7 +249,7 @@ export function TimelineInfoDialog({ mode, today, onSaved, onClose }: Props) {
     }));
   };
 
-  const problem = problemWith(draft, today);
+  const problem = problemWith(draft, today, creating ? [] : mode.timeline.episodes);
 
   // Held back while something is outright wrong, so the dialog never shows a complaint and
   // an aside at the same time.
