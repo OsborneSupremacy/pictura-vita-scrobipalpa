@@ -1,0 +1,3001 @@
+{
+  "timelineId": "01a266c4-6c1a-76fc-ab7a-94ed7fff6c74",
+  "timelineInfo": {
+    "title": "Andrew Kessler's Timeline",
+    "subtitle": "Jefferson, Columbus and Newport",
+    "timelineSubject": {
+      "subjectType": 0,
+      "organization": {
+        "name": "",
+        "obfuscateDates": false,
+        "startPrecision": 0,
+        "start": "0001-01-01",
+        "endPrecision": 0,
+        "end": "9999-12-31",
+        "ongoing": true
+      },
+      "person": {
+        "nameParts": [
+          "Andrew",
+          "Kessler"
+        ],
+        "obfuscateDates": false,
+        "birthPrecision": 0,
+        "birth": "1980-04-22",
+        "deathPrecision": 0,
+        "death": "9999-12-31",
+        "living": true
+      }
+    },
+    "start": "1980-04-22",
+    "end": "9999-12-31",
+    "ongoing": true
+  },
+  "episodes": [
+    {
+      "episodeId": "019b0a0a-3760-764e-b489-c3e0ec3deb9a",
+      "confidentiality": 0,
+      "title": "100 Maple Drive",
+      "subtitle": "Jefferson, OH",
+      "description": "Split-level my parents bought in 1977. They still live there; my bedroom is now Mom's sewing room.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "1980-04-22",
+      "endPrecision": 0,
+      "end": "1998-09-14",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-3659-7c12-9d88-29500f013641"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3779-7b8c-b373-deb4c6968e9d",
+      "confidentiality": 0,
+      "title": "Born",
+      "subtitle": "Ashtabula County Medical Center",
+      "description": "7 lbs 11 oz. Mom says I was two weeks late and have been running behind ever since.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "1980-04-22",
+      "endPrecision": 0,
+      "end": "1980-04-22",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-361d-707f-ae11-5e8601e6a821"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-37a0-7c56-8207-a42f0262e44f",
+      "confidentiality": 0,
+      "title": "Rachel born",
+      "subtitle": "Little sister",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "1983-09-09",
+      "endPrecision": 0,
+      "end": "1983-09-09",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-361d-707f-ae11-5e8601e6a821"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-37a1-7a91-997e-05c8131e4475",
+      "confidentiality": 0,
+      "title": "Rusty",
+      "subtitle": "Beagle mix",
+      "description": "The family dog. Ate an entire Easter ham in 1991 and was completely fine.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "1984-06-01",
+      "endPrecision": 0,
+      "end": "1997-03-11",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-3709-7a2f-8571-dfd6d801dd0d"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-37c6-7049-8953-a2b89364fb4e",
+      "confidentiality": 0,
+      "title": "Little Lambs Preschool",
+      "subtitle": "Jefferson, OH",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "1984-09-01",
+      "endPrecision": 2,
+      "end": "1985-05-31",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-367d-7a9d-b544-dc8e4515cd05"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-37e9-75a1-8506-45e92ccf0b73",
+      "confidentiality": 0,
+      "title": "West Elementary School",
+      "subtitle": "Kindergarten through 5th grade",
+      "description": "Mrs. Dombrowski, 3rd grade, read us The Hobbit after lunch. Best teacher I ever had.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "1985-08-26",
+      "endPrecision": 0,
+      "end": "1991-06-07",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-367d-7a9d-b544-dc8e4515cd05"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-37f7-78bc-b515-462792069570",
+      "confidentiality": 0,
+      "title": "Chickenpox",
+      "subtitle": "",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "1986-02-01",
+      "endPrecision": 2,
+      "end": "1986-02-28",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-373a-7ecd-9ef0-2bceb8fc38cb"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-37f9-7d86-8226-49ead26980b7",
+      "confidentiality": 0,
+      "title": "Cub Scouts",
+      "subtitle": "Pack 51",
+      "description": "Made it to Webelos. My Pinewood Derby car was disqualified for being 0.4 oz over.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "1987-01-01",
+      "endPrecision": 2,
+      "end": "1990-05-31",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-36df-7f83-bfed-c439f11eadbf"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-381b-7c3d-971f-ac111cd6b62e",
+      "confidentiality": 0,
+      "title": "Huffy Pro Thunder BMX",
+      "subtitle": "Red, 20-inch",
+      "description": "7th birthday present. Pegs on the back wheel, which Mom specifically said not to do.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "1987-04-22",
+      "endPrecision": 2,
+      "end": "1992-06-30",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-36d7-7527-bf72-16e84b9a6f36"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3834-7a1a-a1e6-154dd0cd56b8",
+      "confidentiality": 0,
+      "title": "Tonsillectomy",
+      "subtitle": "",
+      "description": "Lived on orange sherbet for a week.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "1987-10-15",
+      "endPrecision": 0,
+      "end": "1987-10-15",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-373a-7ecd-9ef0-2bceb8fc38cb"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3859-72e0-bf5f-a61bbfca4afc",
+      "confidentiality": 0,
+      "title": "Grandpa Walt lives with us",
+      "subtitle": "The converted den on Maple Drive",
+      "description": "Moved in after Grandma died. Taught me cribbage, how to sharpen a pocketknife, and that the Browns would break my heart.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "1988-01-01",
+      "endPrecision": 0,
+      "end": "1990-07-14",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-361d-707f-ae11-5e8601e6a821"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3878-7b56-8813-090a4543d9ad",
+      "confidentiality": 0,
+      "title": "Nintendo",
+      "subtitle": "NES, then Super NES",
+      "description": "Beat Super Mario Bros. 3 without warp whistles. Rachel will tell you she did it first.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "1989-12-25",
+      "endPrecision": 3,
+      "end": "1995-12-31",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-3703-7059-a22e-814508b01da4"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-388c-7665-a8eb-3a72c4098ffc",
+      "confidentiality": 0,
+      "title": "Baseball cards",
+      "subtitle": "",
+      "description": "Still have a 1989 Upper Deck Ken Griffey Jr. rookie in a screw-down case. It is not worth what I thought it would be.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "1990-03-01",
+      "endPrecision": 2,
+      "end": "1994-08-31",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-3703-7059-a22e-814508b01da4"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3891-7b1d-b20d-63ba7d871135",
+      "confidentiality": 0,
+      "title": "Grandpa Walt dies",
+      "subtitle": "Age 81",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "1990-07-14",
+      "endPrecision": 0,
+      "end": "1990-07-14",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-361d-707f-ae11-5e8601e6a821"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-38b6-7b36-b956-bba27e3a73cc",
+      "confidentiality": 0,
+      "title": "Cedar Point",
+      "subtitle": "Day trip",
+      "description": "Tall enough for the Magnum XL-200 by half an inch. I wore my thickest sneakers.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "1990-07-21",
+      "endPrecision": 0,
+      "end": "1990-07-21",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-3727-7658-b4e1-88394053529b"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-38c6-7ca5-a476-c9ef437f0907",
+      "confidentiality": 0,
+      "title": "Suburban Times",
+      "subtitle": "Newspaper carrier",
+      "description": "Route 14: 62 houses, afternoon paper, collected on Saturdays. Best tipper was a retired dentist who paid in silver dollars.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "1991-04-01",
+      "endPrecision": 2,
+      "end": "1994-05-31",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-36a4-7208-82ab-400169fb74de"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-38c9-7782-8916-7b358dd7d711",
+      "confidentiality": 0,
+      "title": "Baseball through the Kowalskis' window",
+      "subtitle": "",
+      "description": "Paid them back $5 a week out of paper route money. It took eleven weeks.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "1991-07-13",
+      "endPrecision": 0,
+      "end": "1991-07-13",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-3601-7945-a5d6-78ea0e61f780"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-38e1-766b-9dc6-fe61831af20a",
+      "confidentiality": 0,
+      "title": "Park Middle School",
+      "subtitle": "6th through 8th grade",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "1991-08-26",
+      "endPrecision": 0,
+      "end": "1994-06-03",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-367d-7a9d-b544-dc8e4515cd05"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-38f4-7797-bf36-12cd9651ccf7",
+      "confidentiality": 0,
+      "title": "Park Middle School basketball",
+      "subtitle": "7th and 8th grade",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "1991-11-01",
+      "endPrecision": 2,
+      "end": "1994-02-28",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-36df-7f83-bfed-c439f11eadbf"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-390f-7367-9d32-82def22fdf46",
+      "confidentiality": 0,
+      "title": "Trek 21-speed",
+      "subtitle": "Mountain bike",
+      "description": "Bought with paper route money. Stolen from the rack outside the Ohio Union, the cable lock cut clean through.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "1992-06-20",
+      "endPrecision": 0,
+      "end": "1999-10-04",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-36d7-7527-bf72-16e84b9a6f36"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3924-74fa-b6e6-f385faf4ae4e",
+      "confidentiality": 0,
+      "title": "Broken left wrist",
+      "subtitle": "BMX jump off the Hendersons' plywood ramp",
+      "description": "Six weeks in a cast. Everybody signed it except the Hendersons.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "1992-08-08",
+      "endPrecision": 0,
+      "end": "1992-09-19",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-373a-7ecd-9ef0-2bceb8fc38cb",
+        "019b0a0a-3601-7945-a5d6-78ea0e61f780"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-393f-7953-acb1-64b7aea2e123",
+      "confidentiality": 0,
+      "title": "Blizzard of '93",
+      "subtitle": "No school for three days",
+      "description": "Built a snow fort tall enough to stand up in. Dad shoveled the driveway four times.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "1993-03-13",
+      "endPrecision": 0,
+      "end": "1993-03-13",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-3601-7945-a5d6-78ea0e61f780"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-395c-7a97-861f-efb6d56ca9f1",
+      "confidentiality": 0,
+      "title": "Myrtle Beach",
+      "subtitle": "Family vacation",
+      "description": "Thirteen hours in the Buick, Rachel and I separated by a cooler.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "1993-07-10",
+      "endPrecision": 0,
+      "end": "1993-07-17",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-3727-7658-b4e1-88394053529b"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3966-7af0-89fa-546968f6e79e",
+      "confidentiality": 0,
+      "title": "Frank's Hardware",
+      "subtitle": "Cashier / general help",
+      "description": "Learned to cut keys, mix paint, and look busy when Frank walked by.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "1994-06-15",
+      "endPrecision": 0,
+      "end": "1998-08-20",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-36a4-7208-82ab-400169fb74de"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3980-7982-a973-852d690f49ab",
+      "confidentiality": 0,
+      "title": "Washington High School",
+      "subtitle": "Class of 1998",
+      "description": "Graduated 23rd of 188. Chemistry with Mr. Haverkamp junior year is the reason for everything that came after.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "1994-08-29",
+      "endPrecision": 0,
+      "end": "1998-06-07",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-367d-7a9d-b544-dc8e4515cd05"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3988-7beb-a42d-b1f5e23cb4fe",
+      "confidentiality": 0,
+      "title": "Mary Sue Jones",
+      "subtitle": "Homecoming to just before prom",
+      "description": "Broke up in the Wendy's parking lot. Still friends on Facebook, which is somehow weirder.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "1994-09-23",
+      "endPrecision": 0,
+      "end": "1996-03-02",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-3638-796f-b4f8-6ef52689661f"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3999-75e2-b1db-a90ae4349c10",
+      "confidentiality": 0,
+      "title": "Washington High School JV basketball",
+      "subtitle": "Two seasons",
+      "description": "Cut from varsity junior year, which hurt worse than I let on.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "1994-11-01",
+      "endPrecision": 2,
+      "end": "1996-02-29",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-36df-7f83-bfed-c439f11eadbf"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-39b7-799a-af94-62bee5d23811",
+      "confidentiality": 0,
+      "title": "1992 Ford Festiva",
+      "subtitle": "Teal, 5-speed",
+      "description": "Bought for $1,800 when I was fifteen, a year before I could legally drive it.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "first-car-1992-ford-festiva.md",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "1995-10-14",
+      "endPrecision": 0,
+      "end": "2001-02-24",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-36d7-7527-bf72-16e84b9a6f36"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-39c2-7baf-a091-fbf1f8979d2e",
+      "confidentiality": 0,
+      "title": "Driver's ed",
+      "subtitle": "Summer session",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "1996-06-10",
+      "endPrecision": 0,
+      "end": "1996-07-12",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-367d-7a9d-b544-dc8e4515cd05",
+        "019b0a0a-36d7-7527-bf72-16e84b9a6f36"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-39c5-72b5-8773-eb3c0997f0b5",
+      "confidentiality": 0,
+      "title": "Driver's license",
+      "subtitle": "Passed on the second try",
+      "description": "Failed the first time for rolling the stop sign on Poplar St. In front of the BMV. With the examiner pointing at it.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "1996-07-19",
+      "endPrecision": 0,
+      "end": "1996-07-19",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-36d7-7527-bf72-16e84b9a6f36"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-39d1-79a1-8d00-28414915da8c",
+      "confidentiality": 0,
+      "title": "Cross country",
+      "subtitle": "Varsity, junior and senior years",
+      "description": "Took it up out of spite after the basketball cut. Turned out to be good at it. PR 17:48.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "1996-08-01",
+      "endPrecision": 2,
+      "end": "1997-11-01",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-36df-7f83-bfed-c439f11eadbf"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-39f0-7b2c-9eac-e9c6e8730eec",
+      "confidentiality": 0,
+      "title": "Glasses",
+      "subtitle": "Nearsighted",
+      "description": "Found out when I couldn't read the board in chemistry. Mr. Haverkamp noticed before I did.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "1996-09-01",
+      "endPrecision": 2,
+      "end": "9999-12-31",
+      "indefinite": true,
+      "categoryIds": [
+        "019b0a0a-373a-7ecd-9ef0-2bceb8fc38cb"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-39ff-797b-9a1a-9fc008e43266",
+      "confidentiality": 0,
+      "title": "Amanda Price",
+      "subtitle": "Summer before senior year",
+      "description": "Ended when she took a lifeguard job at Geneva-on-the-Lake and I took more hours at Frank's.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "1997-06-07",
+      "endPrecision": 0,
+      "end": "1997-08-16",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-3638-796f-b4f8-6ef52689661f"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3a24-79f6-9b1f-db58c89b59af",
+      "confidentiality": 0,
+      "title": "Speeding ticket",
+      "subtitle": "OH-46, 52 in a 35",
+      "description": "Ashtabula County deputy. My first ticket, in the Festiva. The deputy seemed as surprised as I was.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "1997-11-08",
+      "endPrecision": 0,
+      "end": "1997-11-08",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-36d7-7527-bf72-16e84b9a6f36"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3a28-72f1-a8de-55aac0debfc3",
+      "confidentiality": 0,
+      "title": "Morrill Tower, 14th floor",
+      "subtitle": "Ohio State, Columbus",
+      "description": "Freshman dorm. My roommate Kevin from Toledo played Snake on his Nokia at full volume.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "1998-09-14",
+      "endPrecision": 0,
+      "end": "1999-06-11",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-3659-7c12-9d88-29500f013641"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3a4e-7a78-9aeb-d80781363024",
+      "confidentiality": 0,
+      "title": "The Ohio State University",
+      "subtitle": "B.S. Chemical Engineering, minor in Business",
+      "description": "Five years, including a co-op term. Finished with a 3.31. Unit Operations lab nearly ended me.",
+      "url": "https://cbe.osu.edu/",
+      "urlDescription": "OSU Chemical & Biomolecular Engineering",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "1998-09-23",
+      "endPrecision": 0,
+      "end": "2003-06-15",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-367d-7a9d-b544-dc8e4515cd05"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3a55-7ca1-9186-a8cec94c67a3",
+      "confidentiality": 0,
+      "title": "OSU Department of Chemistry",
+      "subtitle": "Glassware washer, 10 hrs/week",
+      "description": "Minimum wage plus all the acetone you could breathe.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "1999-01-11",
+      "endPrecision": 0,
+      "end": "2000-06-09",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-36a4-7208-82ab-400169fb74de"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3a6a-7b57-9251-0074cce077b1",
+      "confidentiality": 0,
+      "title": "Mononucleosis",
+      "subtitle": "",
+      "description": "Missed the last month of winter quarter. Took incompletes in two classes.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "1999-02-01",
+      "endPrecision": 0,
+      "end": "1999-03-05",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-373a-7ecd-9ef0-2bceb8fc38cb"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3a72-7739-856a-90b29617a318",
+      "confidentiality": 0,
+      "title": "84 E. 14th Ave, Apt 240",
+      "subtitle": "Columbus, OH",
+      "description": "Four guys, one bathroom, a couch we found on the curb. Rent was $265 each.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "1999-08-21",
+      "endPrecision": 0,
+      "end": "2003-06-14",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-3659-7c12-9d88-29500f013641"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3a79-7f3a-bfb0-39f59de939ca",
+      "confidentiality": 0,
+      "title": "Jane Smith",
+      "subtitle": "",
+      "description": "Met at a Halloween party on 14th Ave. She was Rosie the Riveter. I was a lab coat with a name tag, which she said didn't count as a costume. She was a nursing student; I was a sophomore who had to look up what a charge nurse was.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "1999-10-30",
+      "endPrecision": 0,
+      "end": "9999-12-31",
+      "indefinite": true,
+      "categoryIds": [
+        "019b0a0a-3638-796f-b4f8-6ef52689661f"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3a9b-76af-a67d-3b4043c6ac36",
+      "confidentiality": 0,
+      "title": "Y2K",
+      "subtitle": "New Year's Eve in Dayton",
+      "description": "At Jane's parents'. Her dad filled the bathtub with water, just in case. Nothing happened. He was not convinced.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "1999-12-31",
+      "endPrecision": 0,
+      "end": "1999-12-31",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-3601-7945-a5d6-78ea0e61f780"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3aa4-70b5-9a55-7abb322d16fd",
+      "confidentiality": 0,
+      "title": "Spring break",
+      "subtitle": "Panama City Beach, FL",
+      "description": "Six of us in a Grand Am. We will not be discussing this further.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2000-03-18",
+      "endPrecision": 0,
+      "end": "2000-03-25",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-3727-7658-b4e1-88394053529b"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3ac3-7e77-ae5c-ef61b55ced24",
+      "confidentiality": 0,
+      "title": "AIChE",
+      "subtitle": "Student chapter, then full member",
+      "description": "",
+      "url": "https://www.aiche.org/",
+      "urlDescription": "American Institute of Chemical Engineers",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "2000-04-01",
+      "endPrecision": 2,
+      "end": "9999-12-31",
+      "indefinite": true,
+      "categoryIds": [
+        "019b0a0a-36df-7f83-bfed-c439f11eadbf",
+        "019b0a0a-36b7-7c1a-9f40-c3784c2e1ac1"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3acd-72ca-aece-abf5f07a259b",
+      "confidentiality": 0,
+      "title": "Back at Maple Drive",
+      "subtitle": "Co-op term",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2001-01-06",
+      "endPrecision": 0,
+      "end": "2001-08-25",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-3659-7c12-9d88-29500f013641"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3ad2-7c98-8b70-cfaa54127386",
+      "confidentiality": 0,
+      "title": "Lakeshore Polymers",
+      "subtitle": "Co-op engineer, Ashtabula, OH",
+      "description": "Dad put in a word. Spent eight months on a debottlenecking study for the PVC line that I'm told they actually used.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2001-01-08",
+      "endPrecision": 0,
+      "end": "2001-08-24",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-36a4-7208-82ab-400169fb74de"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3ae1-7a0d-ad53-ed504dc590e1",
+      "confidentiality": 0,
+      "title": "Aspen HYSYS",
+      "subtitle": "Process simulation",
+      "description": "First used on co-op. Still the first thing I open when someone says 'what if we just…'",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "2001-01-15",
+      "endPrecision": 2,
+      "end": "9999-12-31",
+      "indefinite": true,
+      "categoryIds": [
+        "019b0a0a-36b7-7c1a-9f40-c3784c2e1ac1"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3b00-708f-bf69-a45580cd3784",
+      "confidentiality": 0,
+      "title": "1998 Honda Civic EX",
+      "subtitle": "Silver coupe",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2001-03-03",
+      "endPrecision": 0,
+      "end": "2007-09-22",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-36d7-7527-bf72-16e84b9a6f36"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3b26-7f5f-a48f-a9ebb54c2788",
+      "confidentiality": 0,
+      "title": "Midwest Industrial Chemical",
+      "subtitle": "Summer intern, Reading, OH",
+      "description": "Turned into the job offer.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2002-06-17",
+      "endPrecision": 0,
+      "end": "2002-09-13",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-36a4-7208-82ab-400169fb74de"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3b2b-77bc-9d1c-fa5871e2a0b6",
+      "confidentiality": 0,
+      "title": "Speeding ticket",
+      "subtitle": "I-71 near Lebanon, 79 in a 65",
+      "description": "Driving back to Columbus from the internship on a Saturday morning. $135.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2002-08-03",
+      "endPrecision": 0,
+      "end": "2002-08-03",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-36d7-7527-bf72-16e84b9a6f36"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3b32-7bf6-b60e-100da6768c1e",
+      "confidentiality": 0,
+      "title": "Proposed",
+      "subtitle": "Her parents' back porch, Dayton",
+      "description": "Ring was in a box of Frango mints so she wouldn't guess. She nearly ate it.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2002-12-24",
+      "endPrecision": 0,
+      "end": "2002-12-24",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-3638-796f-b4f8-6ef52689661f"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3b40-741b-ad71-5fc901d2a72f",
+      "confidentiality": 0,
+      "title": "Back at Maple Drive",
+      "subtitle": "Summer after graduation",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2003-06-15",
+      "endPrecision": 0,
+      "end": "2003-08-22",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-3659-7c12-9d88-29500f013641"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3b5b-7421-b95c-c398d46482db",
+      "confidentiality": 0,
+      "title": "Graduated",
+      "subtitle": "Ohio Stadium",
+      "description": "Sat in the rain for three hours. Grandma Kessler brought a poncho for everyone in the family except herself.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2003-06-15",
+      "endPrecision": 0,
+      "end": "2003-06-15",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-367d-7a9d-b544-dc8e4515cd05"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3b83-740e-b781-f9abccf2b312",
+      "confidentiality": 0,
+      "title": "Frank's Hardware (again)",
+      "subtitle": "One last summer",
+      "description": "Frank said I was overqualified and then put me on paint.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2003-06-16",
+      "endPrecision": 0,
+      "end": "2003-08-22",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-36a4-7208-82ab-400169fb74de"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3ba2-7623-b3d4-08b8db6eef58",
+      "confidentiality": 0,
+      "title": "The 2003 blackout",
+      "subtitle": "Working at Frank's Hardware",
+      "description": "",
+      "url": "https://en.wikipedia.org/wiki/Northeast_blackout_of_2003",
+      "urlDescription": "Northeast blackout of 2003",
+      "imageName": "",
+      "narrativeName": "the-2003-blackout.md",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2003-08-14",
+      "endPrecision": 0,
+      "end": "2003-08-14",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-3601-7945-a5d6-78ea0e61f780"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3bba-7648-be21-5c82ad817af5",
+      "confidentiality": 0,
+      "title": "Monmouth St. apartment",
+      "subtitle": "Newport, KY",
+      "description": "Second floor over a guitar repair shop. The landlord took rent in cash, in person, on the first, and liked to talk.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2003-08-23",
+      "endPrecision": 0,
+      "end": "2007-05-31",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-3659-7c12-9d88-29500f013641"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3bbc-71ca-9a26-8abcb9610242",
+      "confidentiality": 0,
+      "title": "AutoCAD P&IDs",
+      "subtitle": "",
+      "description": "Until the drafting group took it over for good.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "2003-09-08",
+      "endPrecision": 2,
+      "end": "2012-12-31",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-36b7-7c1a-9f40-c3784c2e1ac1"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3be4-7251-a946-e13b82022a5e",
+      "confidentiality": 0,
+      "title": "Midwest Industrial Chemical",
+      "subtitle": "Process Engineer",
+      "description": "Resins and coatings intermediates plant in Reading, OH. Started at $52,000.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2003-09-08",
+      "endPrecision": 0,
+      "end": "2008-12-31",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-36a4-7208-82ab-400169fb74de"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3be7-7227-8f83-c59c91de3c47",
+      "confidentiality": 0,
+      "title": "Blood donor",
+      "subtitle": "Hoxworth Blood Center",
+      "description": "Roughly every ten weeks, give or take a couple of years of falling off the wagon.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "2004-02-01",
+      "endPrecision": 2,
+      "end": "9999-12-31",
+      "indefinite": true,
+      "categoryIds": [
+        "019b0a0a-375d-798c-9215-8d0aa3717525"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3c0a-74b8-a4be-70b9552df2f4",
+      "confidentiality": 0,
+      "title": "OSHA 30-Hour",
+      "subtitle": "General Industry",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2004-03-18",
+      "endPrecision": 0,
+      "end": "2004-03-18",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-36b7-7c1a-9f40-c3784c2e1ac1"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3c2a-7824-9162-a10efe500de9",
+      "confidentiality": 0,
+      "title": "Married Jane",
+      "subtitle": "Holy Angels, Dayton, OH",
+      "description": "92 degrees, no air conditioning in the church. Her brother Tom's toast ran eleven minutes.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2004-06-12",
+      "endPrecision": 0,
+      "end": "2004-06-12",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-361d-707f-ae11-5e8601e6a821",
+        "019b0a0a-3638-796f-b4f8-6ef52689661f"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3c38-7115-9acf-bc9d209a5c67",
+      "confidentiality": 0,
+      "title": "Honeymoon",
+      "subtitle": "St. Lucia",
+      "description": "Got so sunburned on day two that I spent day three in the room watching Wimbledon.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2004-06-14",
+      "endPrecision": 0,
+      "end": "2004-06-21",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-3638-796f-b4f8-6ef52689661f",
+        "019b0a0a-3727-7658-b4e1-88394053529b"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3c4c-770e-a917-0f93f9d624f4",
+      "confidentiality": 0,
+      "title": "Rec league basketball",
+      "subtitle": "Thursday nights, Newport",
+      "description": "Ended the night I came down wrong on a rebound. See Health.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2005-01-06",
+      "endPrecision": 0,
+      "end": "2013-03-07",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-36df-7f83-bfed-c439f11eadbf"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3c5e-784c-a595-36648e76b961",
+      "confidentiality": 0,
+      "title": "Pickles",
+      "subtitle": "Tabby, adopted from the Kenton County shelter",
+      "description": "Moved three times with us and was unimpressed every time.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2005-10-08",
+      "endPrecision": 0,
+      "end": "2019-08-02",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-3709-7a2f-8571-dfd6d801dd0d"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3c7c-7d76-946d-31b0070caa64",
+      "confidentiality": 0,
+      "title": "Extended-stay hotel",
+      "subtitle": "Baton Rouge, LA",
+      "description": "Room 214, kitchenette, a view of the I-10 frontage road.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2006-02-12",
+      "endPrecision": 0,
+      "end": "2006-05-20",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-3659-7c12-9d88-29500f013641",
+        "019b0a0a-36a4-7208-82ab-400169fb74de"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3c84-7372-ad98-1bdb65fbc86e",
+      "confidentiality": 0,
+      "title": "Baton Rouge plant start-up",
+      "subtitle": "Temporary assignment",
+      "description": "Three months helping commission the new Gulf Coast unit.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "baton-rouge-plant-start-up.md",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2006-02-13",
+      "endPrecision": 0,
+      "end": "2006-05-19",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-36a4-7208-82ab-400169fb74de",
+        "019b0a0a-3727-7658-b4e1-88394053529b"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3c99-74d6-a68e-00036575cb25",
+      "confidentiality": 0,
+      "title": "Homebrewing",
+      "subtitle": "",
+      "description": "Peak: five-gallon batches every other weekend. Ended after a batch of saison exploded in the basement closet.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "2006-03-01",
+      "endPrecision": 2,
+      "end": "2013-08-31",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-3703-7059-a22e-814508b01da4"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3c9d-7b75-9da5-31caabf6504e",
+      "confidentiality": 0,
+      "title": "Habitat for Humanity build",
+      "subtitle": "Company volunteer day, Covington",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2006-09-16",
+      "endPrecision": 0,
+      "end": "2006-09-16",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-375d-798c-9215-8d0aa3717525"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3cb0-7893-a7a2-27d5faed4b6f",
+      "confidentiality": 0,
+      "title": "Six Sigma Green Belt",
+      "subtitle": "",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2006-10-12",
+      "endPrecision": 0,
+      "end": "2006-10-12",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-36b7-7c1a-9f40-c3784c2e1ac1"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3cc7-7a14-bb89-f80a80207e92",
+      "confidentiality": 0,
+      "title": "1485 Park Ct.",
+      "subtitle": "Newport, KY",
+      "description": "1920s brick two-story in the East Row. Paid $164,900. Every project in this house turns into three projects.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2007-06-01",
+      "endPrecision": 0,
+      "end": "9999-12-31",
+      "indefinite": true,
+      "categoryIds": [
+        "019b0a0a-3659-7c12-9d88-29500f013641"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3cdf-7df3-937a-52dab6c02001",
+      "confidentiality": 0,
+      "title": "Emma",
+      "subtitle": "Born at St. Elizabeth, Edgewood, KY",
+      "description": "Born five weeks after we closed on the house. Painted the nursery the weekend before.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2007-08-19",
+      "endPrecision": 0,
+      "end": "9999-12-31",
+      "indefinite": true,
+      "categoryIds": [
+        "019b0a0a-361d-707f-ae11-5e8601e6a821"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3ce7-79c4-8ddb-d09fcde018c3",
+      "confidentiality": 0,
+      "title": "2005 Honda Odyssey",
+      "subtitle": "Minivan, bought used with 41k miles",
+      "description": "Traded the coupe a month after Emma was born. I'd like to say I didn't mind.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2007-09-22",
+      "endPrecision": 0,
+      "end": "2015-05-16",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-36d7-7527-bf72-16e84b9a6f36"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3cf2-78e6-9162-ebc123e9b40e",
+      "confidentiality": 0,
+      "title": "Appendectomy",
+      "subtitle": "St. Elizabeth, Edgewood",
+      "description": "Thought it was bad Skyline. It was not bad Skyline.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2008-01-19",
+      "endPrecision": 0,
+      "end": "2008-01-19",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-373a-7ecd-9ef0-2bceb8fc38cb"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3d0a-7564-bf48-efc88acddc0b",
+      "confidentiality": 0,
+      "title": "Passed the PE exam",
+      "subtitle": "Chemical, first attempt",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "passed-the-pe-exam.md",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2008-04-11",
+      "endPrecision": 0,
+      "end": "2008-04-11",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-36b7-7c1a-9f40-c3784c2e1ac1"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3d2c-75c1-9e43-47a8c96dd95a",
+      "confidentiality": 0,
+      "title": "Professional Engineer",
+      "subtitle": "Kentucky",
+      "description": "",
+      "url": "https://ncees.org/engineering/pe/",
+      "urlDescription": "NCEES: about the PE exam",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2008-07-15",
+      "endPrecision": 0,
+      "end": "9999-12-31",
+      "indefinite": true,
+      "categoryIds": [
+        "019b0a0a-36b7-7c1a-9f40-c3784c2e1ac1",
+        "019b0a0a-36a4-7208-82ab-400169fb74de"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3d3e-7ad0-95f8-a297d26f8ea7",
+      "confidentiality": 0,
+      "title": "The Ike windstorm",
+      "subtitle": "Power out five days",
+      "description": "",
+      "url": "https://en.wikipedia.org/wiki/Hurricane_Ike",
+      "urlDescription": "Hurricane Ike",
+      "imageName": "",
+      "narrativeName": "the-ike-windstorm.md",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2008-09-14",
+      "endPrecision": 0,
+      "end": "2008-09-19",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-3601-7945-a5d6-78ea0e61f780",
+        "019b0a0a-3659-7c12-9d88-29500f013641"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3d65-74c5-ab66-3655b6dd89cc",
+      "confidentiality": 0,
+      "title": "Midwest Industrial Chemical",
+      "subtitle": "Senior Process Engineer",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2009-01-01",
+      "endPrecision": 0,
+      "end": "2014-03-31",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-36a4-7208-82ab-400169fb74de"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3d88-7855-aeff-e776f834eebd",
+      "confidentiality": 0,
+      "title": "Speeding ticket",
+      "subtitle": "I-275, Erlanger, KY, 74 in a 55",
+      "description": "Went to traffic school to keep the points off. Four hours in a Holiday Inn conference room.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2009-03-14",
+      "endPrecision": 0,
+      "end": "2009-03-14",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-36d7-7527-bf72-16e84b9a6f36"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3da6-7b36-b6df-b29c6b8f564b",
+      "confidentiality": 0,
+      "title": "Xavier University",
+      "subtitle": "MBA, evening program",
+      "description": "Tuesday and Thursday nights for three years. The company paid 80%, which came with a two-year stay-or-repay clause.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2009-08-24",
+      "endPrecision": 0,
+      "end": "2012-05-05",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-367d-7a9d-b544-dc8e4515cd05",
+        "019b0a0a-36b7-7c1a-9f40-c3784c2e1ac1"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3db8-7f66-bb4d-c42ddbdd53ab",
+      "confidentiality": 3,
+      "title": "Rough patch",
+      "subtitle": "Six sessions with a counselor",
+      "description": "A two-year-old, another on the way, me working sixty-hour weeks and taking MBA classes two nights a week. Best money we ever spent.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "2009-09-01",
+      "endPrecision": 2,
+      "end": "2010-01-15",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-3638-796f-b4f8-6ef52689661f"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3dc3-749e-819c-0ee36593ea73",
+      "confidentiality": 0,
+      "title": "Gatlinburg",
+      "subtitle": "Great Smoky Mountains",
+      "description": "Hiked Alum Cave with Emma in the backpack carrier. She slept through the views.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2009-10-09",
+      "endPrecision": 0,
+      "end": "2009-10-12",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-3727-7658-b4e1-88394053529b"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3deb-7eba-ada4-8b81154be31f",
+      "confidentiality": 0,
+      "title": "Owen",
+      "subtitle": "Born at St. Elizabeth, Edgewood, KY",
+      "description": "Arrived during a snowstorm. I shoveled the driveway with Jane timing contractions from the porch.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2010-02-03",
+      "endPrecision": 0,
+      "end": "9999-12-31",
+      "indefinite": true,
+      "categoryIds": [
+        "019b0a0a-361d-707f-ae11-5e8601e6a821"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3df1-73cb-8642-7789b811a6c0",
+      "confidentiality": 0,
+      "title": "Reds 20-game plan",
+      "subtitle": "Great American Ball Park",
+      "description": "Section 137. Dropped it when Lucy was born and nobody could make the night games.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2010-03-15",
+      "endPrecision": 0,
+      "end": "2014-09-28",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-3703-7059-a22e-814508b01da4"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3df7-7853-b237-1308639ce5e7",
+      "confidentiality": 0,
+      "title": "HAZOP facilitator training",
+      "subtitle": "Houston, TX",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2010-05-17",
+      "endPrecision": 0,
+      "end": "2010-05-21",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-36b7-7c1a-9f40-c3784c2e1ac1",
+        "019b0a0a-3727-7658-b4e1-88394053529b"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3df8-79d2-8884-2ab45a4515e9",
+      "confidentiality": 0,
+      "title": "Fender bender",
+      "subtitle": "Kroger lot, Bellevue, KY",
+      "description": "Backed into a pickup that was backing into me. Both of us at fault, both of us embarrassed.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2011-01-26",
+      "endPrecision": 0,
+      "end": "2011-01-26",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-36d7-7527-bf72-16e84b9a6f36"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3e1b-7e9d-8919-b94fa327657c",
+      "confidentiality": 0,
+      "title": "Kentucky Derby party",
+      "subtitle": "Won the pool",
+      "description": "Picked Animal Kingdom because I liked the name. 20-1. Won $60 and have bet on nothing since.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2011-05-07",
+      "endPrecision": 0,
+      "end": "2011-05-07",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-3601-7945-a5d6-78ea0e61f780"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3e32-7639-b5c2-2b95c1e0f937",
+      "confidentiality": 0,
+      "title": "Gallon donor pin",
+      "subtitle": "Hoxworth",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2011-07-09",
+      "endPrecision": 0,
+      "end": "2011-07-09",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-375d-798c-9215-8d0aa3717525"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3e44-7d0b-a7f9-02a0013dafcf",
+      "confidentiality": 0,
+      "title": "Reactor 3 relief valve lift",
+      "subtitle": "Led the incident investigation",
+      "description": "Nobody hurt, nothing left the site. My first root-cause investigation as lead. We found a mis-set interlock from a 2009 change that never got a proper MOC review.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2011-10-27",
+      "endPrecision": 0,
+      "end": "2011-10-27",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-36a4-7208-82ab-400169fb74de"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3e4c-7a40-ab80-46fca2ccbdf0",
+      "confidentiality": 0,
+      "title": "Flying Pig Half Marathon",
+      "subtitle": "2:04:11",
+      "description": "",
+      "url": "https://flyingpigmarathon.com/",
+      "urlDescription": "Flying Pig Marathon",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2012-05-06",
+      "endPrecision": 0,
+      "end": "2012-05-06",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-36df-7f83-bfed-c439f11eadbf"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3e5a-7d87-ba75-4d7c41154d2b",
+      "confidentiality": 0,
+      "title": "Dad retires",
+      "subtitle": "34 years at Lakeshore Polymers",
+      "description": "Maintenance machinist the whole time. The plant gave him a clock; the guys on second shift gave him a hand-turned walnut bowl, which he likes a lot better.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2012-05-31",
+      "endPrecision": 0,
+      "end": "2012-05-31",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-361d-707f-ae11-5e8601e6a821"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3e61-7547-a0a8-b7fed173c0ee",
+      "confidentiality": 0,
+      "title": "Six Sigma Black Belt",
+      "subtitle": "",
+      "description": "Project was cutting off-spec batches on the resin line. Got it from 4.1% to 1.6%.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2012-09-28",
+      "endPrecision": 0,
+      "end": "2012-09-28",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-36b7-7c1a-9f40-c3784c2e1ac1"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3e6d-7f9d-be77-6375f32362cf",
+      "confidentiality": 0,
+      "title": "Woodworking",
+      "subtitle": "",
+      "description": "Started with a workbench from a magazine plan. Built Lucy's crib in 2014. The garage has been unavailable for parking ever since.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "2012-11-01",
+      "endPrecision": 2,
+      "end": "9999-12-31",
+      "indefinite": true,
+      "categoryIds": [
+        "019b0a0a-3703-7059-a22e-814508b01da4"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3e8a-7834-b38a-3dca68284c19",
+      "confidentiality": 0,
+      "title": "Torn meniscus",
+      "subtitle": "Right knee, rec league",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2013-03-07",
+      "endPrecision": 0,
+      "end": "2013-03-07",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-373a-7ecd-9ef0-2bceb8fc38cb",
+        "019b0a0a-36df-7f83-bfed-c439f11eadbf"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3eb2-7e70-91e0-e5bf13ed1d0a",
+      "confidentiality": 0,
+      "title": "Walt Disney World",
+      "subtitle": "On a rented scooter",
+      "description": "Sixteen days after tearing my meniscus. The scooter got us to the front of more lines than I'd like to admit.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2013-03-23",
+      "endPrecision": 0,
+      "end": "2013-03-30",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-3727-7658-b4e1-88394053529b",
+        "019b0a0a-373a-7ecd-9ef0-2bceb8fc38cb"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3eb8-7df5-9bd7-60d2e0940fcf",
+      "confidentiality": 0,
+      "title": "Knee arthroscopy",
+      "subtitle": "Right knee",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "knee-arthroscopy.md",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2013-04-18",
+      "endPrecision": 0,
+      "end": "2013-04-18",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-373a-7ecd-9ef0-2bceb8fc38cb"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3ed9-757c-94cb-5768196fd1aa",
+      "confidentiality": 0,
+      "title": "East Row neighborhood association",
+      "subtitle": "Treasurer",
+      "description": "Five years of reconciling the house-tour ticket money. Never again, said happily.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "2014-01-01",
+      "endPrecision": 2,
+      "end": "2018-12-31",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-375d-798c-9215-8d0aa3717525"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3ee2-7d40-8568-43b422e0d1ab",
+      "confidentiality": 0,
+      "title": "Locked out in the polar vortex",
+      "subtitle": "-12°F",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "locked-out-in-the-polar-vortex.md",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2014-01-07",
+      "endPrecision": 0,
+      "end": "2014-01-07",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-3601-7945-a5d6-78ea0e61f780"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3f02-7afd-bed1-4f48bb90ae09",
+      "confidentiality": 0,
+      "title": "Midwest Industrial Chemical",
+      "subtitle": "Production Manager, Resins Unit",
+      "description": "Forty-one people across four shifts. Learned that the hard part is never the chemistry.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2014-04-01",
+      "endPrecision": 0,
+      "end": "2019-12-31",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-36a4-7208-82ab-400169fb74de"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3f0e-7cae-b0cc-34318245d116",
+      "confidentiality": 0,
+      "title": "2006 BMW M6",
+      "subtitle": "Used, 68k miles",
+      "description": "Silver gray, V10. Jane called it 'the girlfriend.' Sold it when the SMG pump was quoted at $4,200.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2014-08-09",
+      "endPrecision": 0,
+      "end": "2019-04-27",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-36d7-7527-bf72-16e84b9a6f36"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3f15-78e5-a824-0ba9fa137575",
+      "confidentiality": 0,
+      "title": "Lucy",
+      "subtitle": "Born at St. Elizabeth, Edgewood, KY",
+      "description": "The Sunday after Thanksgiving. We ate leftover turkey sandwiches in the delivery room.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2014-11-30",
+      "endPrecision": 0,
+      "end": "9999-12-31",
+      "indefinite": true,
+      "categoryIds": [
+        "019b0a0a-361d-707f-ae11-5e8601e6a821"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3f25-7cfd-aec6-e889f780c1a7",
+      "confidentiality": 0,
+      "title": "Lost 30 pounds",
+      "subtitle": "",
+      "description": "Logging every meal and training for a marathon I didn't end up running until 2016.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2015-01-05",
+      "endPrecision": 0,
+      "end": "2015-09-30",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-373a-7ecd-9ef0-2bceb8fc38cb"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3f39-71c3-bb8a-8170c0561579",
+      "confidentiality": 0,
+      "title": "2015 Toyota Highlander",
+      "subtitle": "The family hauler",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2015-05-16",
+      "endPrecision": 0,
+      "end": "9999-12-31",
+      "indefinite": true,
+      "categoryIds": [
+        "019b0a0a-36d7-7527-bf72-16e84b9a6f36"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3f54-7b11-88ea-417f1897a0a2",
+      "confidentiality": 0,
+      "title": "Speeding ticket",
+      "subtitle": "AA Highway, Mason County, KY, 71 in a 55",
+      "description": "In the BMW. Deserved.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2015-07-25",
+      "endPrecision": 0,
+      "end": "2015-07-25",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-36d7-7527-bf72-16e84b9a6f36"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3f58-782f-8f8b-8ca0069fa94a",
+      "confidentiality": 0,
+      "title": "Antwerp, Belgium",
+      "subtitle": "Sister-plant visit",
+      "description": "Two weeks benchmarking their resin line. Their control room was quieter than my kitchen.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2015-09-14",
+      "endPrecision": 0,
+      "end": "2015-09-25",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-3727-7658-b4e1-88394053529b",
+        "019b0a0a-36a4-7208-82ab-400169fb74de"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3f68-795b-bb33-dc7c9b931334",
+      "confidentiality": 0,
+      "title": "Flying Pig Marathon",
+      "subtitle": "4:31:52",
+      "description": "Never again. (Signed up for 2017 a month later. Did not run it.)",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2016-05-01",
+      "endPrecision": 0,
+      "end": "2016-05-01",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-36df-7f83-bfed-c439f11eadbf"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3f73-798b-8da8-4d00e687c791",
+      "confidentiality": 0,
+      "title": "Moose",
+      "subtitle": "Black Lab",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "moose.md",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2016-06-11",
+      "endPrecision": 0,
+      "end": "9999-12-31",
+      "indefinite": true,
+      "categoryIds": [
+        "019b0a0a-3709-7a2f-8571-dfd6d801dd0d"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3f77-7b08-a459-5ecbffe5538a",
+      "confidentiality": 0,
+      "title": "Cincinnati State",
+      "subtitle": "Adjunct instructor, Process Safety (evenings)",
+      "description": "Ended when everything went to Zoom and I decided I'd rather not.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2017-08-21",
+      "endPrecision": 0,
+      "end": "2020-05-08",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-36a4-7208-82ab-400169fb74de"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3f97-72c5-8246-5686492a66df",
+      "confidentiality": 0,
+      "title": "Coached Owen's basketball team",
+      "subtitle": "NKY youth league, 3rd to 5th grade",
+      "description": "Record over three seasons: 19-23. Every kid scored at least once, which was the real goal.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2017-11-04",
+      "endPrecision": 0,
+      "end": "2020-02-29",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-36df-7f83-bfed-c439f11eadbf",
+        "019b0a0a-361d-707f-ae11-5e8601e6a821"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3faf-7778-bdbb-3a051e477045",
+      "confidentiality": 0,
+      "title": "Hit a deer",
+      "subtitle": "AA Highway near Alexandria, KY",
+      "description": "$3,900 in damage to the Highlander. The deer walked away. The Highlander did not, for nine days.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2017-11-13",
+      "endPrecision": 0,
+      "end": "2017-11-13",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-36d7-7527-bf72-16e84b9a6f36"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3fb5-722f-9b4c-15e246a41291",
+      "confidentiality": 0,
+      "title": "Influenza A",
+      "subtitle": "Whole household",
+      "description": "Lucy brought it home from preschool. Then it went through the house in birth order.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2018-01-27",
+      "endPrecision": 0,
+      "end": "2018-02-03",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-373a-7ecd-9ef0-2bceb8fc38cb",
+        "019b0a0a-361d-707f-ae11-5e8601e6a821"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3fb6-74fc-883f-235807e9bc8e",
+      "confidentiality": 0,
+      "title": "Sandbagging, Ohio River flood",
+      "subtitle": "Crest: 60.5 ft",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "ohio-river-flood-2018.md",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2018-02-25",
+      "endPrecision": 0,
+      "end": "2018-02-25",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-375d-798c-9215-8d0aa3717525",
+        "019b0a0a-3601-7945-a5d6-78ea0e61f780"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3fbe-7e8e-85c4-bd1467bfb89c",
+      "confidentiality": 0,
+      "title": "Barbecue",
+      "subtitle": "Weber Smokey Mountain",
+      "description": "Brisket record: 16 hours, 2 a.m. start, one alarm slept through.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "2018-06-01",
+      "endPrecision": 2,
+      "end": "9999-12-31",
+      "indefinite": true,
+      "categoryIds": [
+        "019b0a0a-3703-7059-a22e-814508b01da4"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3fd9-70c7-9bb0-146670763c53",
+      "confidentiality": 0,
+      "title": "Yellowstone road trip",
+      "subtitle": "4,100 miles in the Highlander",
+      "description": "Badlands, Yellowstone, the Tetons, Mount Rushmore. Lucy asked 'are we there yet' 61 times. Owen kept count.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2018-07-07",
+      "endPrecision": 0,
+      "end": "2018-07-21",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-3727-7658-b4e1-88394053529b"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3fe1-70f1-a169-7de00ff4095d",
+      "confidentiality": 0,
+      "title": "Nugget",
+      "subtitle": "Owen's hamster",
+      "description": "Escaped twice. Found once.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2018-12-25",
+      "endPrecision": 0,
+      "end": "2020-09-14",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-3709-7a2f-8571-dfd6d801dd0d"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3ffd-734e-9d36-eb996be9d0db",
+      "confidentiality": 0,
+      "title": "Raccoon in the attic",
+      "subtitle": "",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "raccoon-in-the-attic.md",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2019-03-02",
+      "endPrecision": 0,
+      "end": "2019-03-20",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-3601-7945-a5d6-78ea0e61f780",
+        "019b0a0a-3659-7c12-9d88-29500f013641"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-3fff-741f-b778-81c61e2c31ab",
+      "confidentiality": 0,
+      "title": "2019 Ford F-150",
+      "subtitle": "XLT SuperCrew, 2.7 EcoBoost",
+      "description": "Bought for the lumber runs. Mostly used for the lumber runs.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2019-05-04",
+      "endPrecision": 0,
+      "end": "9999-12-31",
+      "indefinite": true,
+      "categoryIds": [
+        "019b0a0a-36d7-7527-bf72-16e84b9a6f36"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-4002-73a8-a320-23eb608b88b0",
+      "confidentiality": 0,
+      "title": "Rachel's wedding",
+      "subtitle": "Erie, PA",
+      "description": "Did a reading. Lucy was the flower girl and threw the petals all at once in the first pew.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2019-10-05",
+      "endPrecision": 0,
+      "end": "2019-10-05",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-361d-707f-ae11-5e8601e6a821"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-401c-75bd-8a8e-13211b20b3bd",
+      "confidentiality": 0,
+      "title": "Amateur radio",
+      "subtitle": "Technician, then General",
+      "description": "Passed the Technician exam at the Milford hamfest. Upgraded to General in 2021.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2019-11-16",
+      "endPrecision": 0,
+      "end": "9999-12-31",
+      "indefinite": true,
+      "categoryIds": [
+        "019b0a0a-3703-7059-a22e-814508b01da4"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-4026-7b1e-b35e-ed65c26ae7c5",
+      "confidentiality": 0,
+      "title": "Midwest Industrial Chemical",
+      "subtitle": "Plant Engineering Manager",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2020-01-01",
+      "endPrecision": 0,
+      "end": "9999-12-31",
+      "indefinite": true,
+      "categoryIds": [
+        "019b0a0a-36a4-7208-82ab-400169fb74de"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-4042-747b-8adb-e9a573c0bf10",
+      "confidentiality": 0,
+      "title": "Essential-worker letter",
+      "subtitle": "COVID-19",
+      "description": "HR handed everybody a letter to keep in the glovebox in case we got pulled over on the way in. Nobody ever asked to see it.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2020-03-23",
+      "endPrecision": 0,
+      "end": "2020-03-23",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-36a4-7208-82ab-400169fb74de",
+        "019b0a0a-3601-7945-a5d6-78ea0e61f780"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-4067-75ec-845d-88ff0d487cc2",
+      "confidentiality": 0,
+      "title": "Food pantry deliveries",
+      "subtitle": "Freestore Foodbank, Saturdays",
+      "description": "Owen rode along and ran the boxes to porches.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2020-04-04",
+      "endPrecision": 0,
+      "end": "2020-08-29",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-375d-798c-9215-8d0aa3717525"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-408b-7f5f-95b7-2af8db6a21ae",
+      "confidentiality": 0,
+      "title": "Sourdough",
+      "subtitle": "The starter was named Doughvid",
+      "description": "Like everybody else. Doughvid died of neglect sometime in October.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2020-04-04",
+      "endPrecision": 2,
+      "end": "2020-10-31",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-3703-7059-a22e-814508b01da4",
+        "019b0a0a-3601-7945-a5d6-78ea0e61f780"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-40a9-7904-a1df-d961807cf2aa",
+      "confidentiality": 0,
+      "title": "Python",
+      "subtitle": "Self-taught",
+      "description": "Picked up during lockdown so I'd stop building the same pivot table every Monday morning.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "2020-06-01",
+      "endPrecision": 2,
+      "end": "9999-12-31",
+      "indefinite": true,
+      "categoryIds": [
+        "019b0a0a-36b7-7c1a-9f40-c3784c2e1ac1"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-40bd-7c84-8905-2db74722a844",
+      "confidentiality": 0,
+      "title": "COVID-19",
+      "subtitle": "",
+      "description": "Lost taste and smell for about three weeks. Jane and the kids tested negative the whole time, somehow.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2020-12-03",
+      "endPrecision": 0,
+      "end": "2020-12-15",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-373a-7ecd-9ef0-2bceb8fc38cb"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-40da-7d9e-a29b-e874edbdd2bf",
+      "confidentiality": 0,
+      "title": "Pickleball",
+      "subtitle": "Tuesday mornings with the neighbors",
+      "description": "Started as a joke. It is no longer a joke.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2021-04-06",
+      "endPrecision": 0,
+      "end": "9999-12-31",
+      "indefinite": true,
+      "categoryIds": [
+        "019b0a0a-36df-7f83-bfed-c439f11eadbf"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-40f8-7248-8680-581e1d481c8d",
+      "confidentiality": 0,
+      "title": "Outer Banks",
+      "subtitle": "Corolla, NC",
+      "description": "First trip after COVID. Saw the wild horses on the last day, after a week of looking.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2021-07-17",
+      "endPrecision": 0,
+      "end": "2021-07-24",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-3727-7658-b4e1-88394053529b"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-40f9-72f1-af4c-4dc9ac274b1a",
+      "confidentiality": 0,
+      "title": "Kidney stone",
+      "subtitle": "4 mm",
+      "description": "Worst pain of my life, and I've had my knee scoped.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2021-09-12",
+      "endPrecision": 0,
+      "end": "2021-09-12",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-373a-7ecd-9ef0-2bceb8fc38cb"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-411f-7551-ab74-338f4a80467e",
+      "confidentiality": 0,
+      "title": "Mom's hip replacement",
+      "subtitle": "Drove up to Jefferson to help",
+      "description": "Learned more about compression socks and raised toilet seats than I ever wanted to.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2022-03-18",
+      "endPrecision": 0,
+      "end": "2022-03-26",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-361d-707f-ae11-5e8601e6a821"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-412f-7f3d-9fe5-0c2df79c53df",
+      "confidentiality": 0,
+      "title": "Moose ate a Lego Millennium Falcon",
+      "subtitle": "Some of it",
+      "description": "Lucy's Christmas present. He was fine. The Falcon was not, and neither was Lucy.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2022-12-27",
+      "endPrecision": 0,
+      "end": "2022-12-27",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-3601-7945-a5d6-78ea0e61f780"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-414b-7cbe-82c9-5463155ae0a1",
+      "confidentiality": 3,
+      "title": "Blood pressure medication",
+      "subtitle": "",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "2023-05-01",
+      "endPrecision": 2,
+      "end": "9999-12-31",
+      "indefinite": true,
+      "categoryIds": [
+        "019b0a0a-373a-7ecd-9ef0-2bceb8fc38cb"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-416b-7436-8505-68868c6db7c5",
+      "confidentiality": 0,
+      "title": "20-year service award",
+      "subtitle": "Midwest Industrial Chemical",
+      "description": "A Seiko watch and a sheet cake with my name spelled 'Andy Kesler.'",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2023-09-08",
+      "endPrecision": 0,
+      "end": "2023-09-08",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-36a4-7208-82ab-400169fb74de"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-417e-79b3-b158-85f392b2d454",
+      "confidentiality": 0,
+      "title": "Speeding ticket",
+      "subtitle": "School zone, Fort Thomas, KY, 31 in a 20",
+      "description": "Paid the $148 without arguing. The officer's son was on Owen's team.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2023-10-17",
+      "endPrecision": 0,
+      "end": "2023-10-17",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-36d7-7527-bf72-16e84b9a6f36"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-4185-77cb-8e19-00e376311e60",
+      "confidentiality": 0,
+      "title": "Genealogy",
+      "subtitle": "",
+      "description": "Traced the Kessler line to a Lutheran parish in Hesse that sent three brothers to Cleveland in 1867.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "2024-01-01",
+      "endPrecision": 2,
+      "end": "9999-12-31",
+      "indefinite": true,
+      "categoryIds": [
+        "019b0a0a-3703-7059-a22e-814508b01da4"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-41a1-78c0-9786-6b0a59edebe3",
+      "confidentiality": 0,
+      "title": "Total solar eclipse",
+      "subtitle": "Wapakoneta, OH",
+      "description": "Three and a half hours of traffic home for almost four minutes of totality. Would do it again tomorrow.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2024-04-08",
+      "endPrecision": 0,
+      "end": "2024-04-08",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-3601-7945-a5d6-78ea0e61f780",
+        "019b0a0a-3727-7658-b4e1-88394053529b"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-41c2-710c-b3d7-fe6722c6a6de",
+      "confidentiality": 0,
+      "title": "Ireland",
+      "subtitle": "20th anniversary",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "ireland.md",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2024-06-08",
+      "endPrecision": 0,
+      "end": "2024-06-18",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-3727-7658-b4e1-88394053529b",
+        "019b0a0a-3638-796f-b4f8-6ef52689661f"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-41de-7028-897e-20181dd37420",
+      "confidentiality": 0,
+      "title": "First colonoscopy",
+      "subtitle": "All clear",
+      "description": "The prep is the entire story.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2025-04-09",
+      "endPrecision": 0,
+      "end": "2025-04-09",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-373a-7ecd-9ef0-2bceb8fc38cb"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-4201-737f-b5e1-28c36205de13",
+      "confidentiality": 0,
+      "title": "Emma graduates high school",
+      "subtitle": "Newport High School",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2025-05-30",
+      "endPrecision": 0,
+      "end": "2025-05-30",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-361d-707f-ae11-5e8601e6a821"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-4220-7e78-8708-03bdce06e6df",
+      "confidentiality": 0,
+      "title": "Emma moves into her dorm",
+      "subtitle": "University of Kentucky, Lexington",
+      "description": "Two trips in the F-150. Lucy cried harder than Jane did, which is saying something.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2025-08-20",
+      "endPrecision": 0,
+      "end": "2025-08-20",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-361d-707f-ae11-5e8601e6a821"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-4233-7333-afd6-092d8db5e93f",
+      "confidentiality": 0,
+      "title": "Owen gets his learner's permit",
+      "subtitle": "",
+      "description": "First drive was to Kroger. He signaled for every single parking-lot turn.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2026-02-10",
+      "endPrecision": 0,
+      "end": "2026-02-10",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-361d-707f-ae11-5e8601e6a821"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-425b-7817-b64d-1793b1d60271",
+      "confidentiality": 0,
+      "title": "College visits with Owen",
+      "subtitle": "Purdue and Rose-Hulman",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2026-04-03",
+      "endPrecision": 0,
+      "end": "2026-04-05",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-3727-7658-b4e1-88394053529b",
+        "019b0a0a-361d-707f-ae11-5e8601e6a821"
+      ]
+    },
+    {
+      "episodeId": "019b0a0a-4262-7702-b58e-c9a46d67c902",
+      "confidentiality": 0,
+      "title": "Dad's 75th birthday",
+      "subtitle": "Geneva-on-the-Lake, OH",
+      "description": "Gave the toast. Kept it under three minutes, unlike some brothers-in-law.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2026-06-14",
+      "endPrecision": 0,
+      "end": "2026-06-14",
+      "indefinite": false,
+      "categoryIds": [
+        "019b0a0a-361d-707f-ae11-5e8601e6a821"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "categoryId": "019b0a0a-3601-7945-a5d6-78ea0e61f780",
+      "title": "Anecdotes",
+      "subtitle": "Stories worth retelling",
+      "description": "",
+      "confidentiality": 2,
+      "sortOrder": 0,
+      "icon": "message-circle",
+      "color": "#64748b"
+    },
+    {
+      "categoryId": "019b0a0a-361d-707f-ae11-5e8601e6a821",
+      "title": "Family",
+      "subtitle": "Births, weddings, milestones",
+      "description": "",
+      "confidentiality": 1,
+      "sortOrder": 1,
+      "icon": "users",
+      "color": "#c2410c"
+    },
+    {
+      "categoryId": "019b0a0a-3638-796f-b4f8-6ef52689661f",
+      "title": "Relationships",
+      "subtitle": "",
+      "description": "",
+      "confidentiality": 3,
+      "sortOrder": 2,
+      "icon": "heart",
+      "color": "#db2777"
+    },
+    {
+      "categoryId": "019b0a0a-3659-7c12-9d88-29500f013641",
+      "title": "Residence",
+      "subtitle": "Where I've lived",
+      "description": "",
+      "confidentiality": 2,
+      "sortOrder": 3,
+      "icon": "house",
+      "color": "#0f766e"
+    },
+    {
+      "categoryId": "019b0a0a-367d-7a9d-b544-dc8e4515cd05",
+      "title": "Education",
+      "subtitle": "",
+      "description": "",
+      "confidentiality": 1,
+      "sortOrder": 4,
+      "icon": "graduation-cap",
+      "color": "#15803d"
+    },
+    {
+      "categoryId": "019b0a0a-36a4-7208-82ab-400169fb74de",
+      "title": "Employment",
+      "subtitle": "",
+      "description": "",
+      "confidentiality": 1,
+      "sortOrder": 5,
+      "icon": "factory",
+      "color": "#1e40af"
+    },
+    {
+      "categoryId": "019b0a0a-36b7-7c1a-9f40-c3784c2e1ac1",
+      "title": "Skills & Credentials",
+      "subtitle": "Licences, certifications, tools",
+      "description": "Things I've been certified in or used enough to be dangerous with. An end date means I stopped using it day to day, not that I've forgotten how.",
+      "confidentiality": 1,
+      "sortOrder": 6,
+      "icon": "award",
+      "color": "#0369a1"
+    },
+    {
+      "categoryId": "019b0a0a-36d7-7527-bf72-16e84b9a6f36",
+      "title": "Vehicles",
+      "subtitle": "Bikes, cars, and the tickets that came with them",
+      "description": "Started this whole spreadsheet to answer one question: how many speeding tickets have I had? (Five. So far.)",
+      "confidentiality": 2,
+      "sortOrder": 7,
+      "icon": "car",
+      "color": "#374151"
+    },
+    {
+      "categoryId": "019b0a0a-36df-7f83-bfed-c439f11eadbf",
+      "title": "Activities",
+      "subtitle": "Teams, clubs and organized things",
+      "description": "",
+      "confidentiality": 1,
+      "sortOrder": 8,
+      "icon": "trophy",
+      "color": "#ca8a04"
+    },
+    {
+      "categoryId": "019b0a0a-3703-7059-a22e-814508b01da4",
+      "title": "Interests",
+      "subtitle": "Hobbies, obsessions and phases",
+      "description": "",
+      "confidentiality": 1,
+      "sortOrder": 9,
+      "icon": "lightbulb",
+      "color": "#7c3aed"
+    },
+    {
+      "categoryId": "019b0a0a-3709-7a2f-8571-dfd6d801dd0d",
+      "title": "Pets",
+      "subtitle": "",
+      "description": "",
+      "confidentiality": 2,
+      "sortOrder": 10,
+      "icon": "paw-print",
+      "color": "#92400e"
+    },
+    {
+      "categoryId": "019b0a0a-3727-7658-b4e1-88394053529b",
+      "title": "Travel",
+      "subtitle": "Vacations and work trips",
+      "description": "",
+      "confidentiality": 2,
+      "sortOrder": 11,
+      "icon": "plane",
+      "color": "#0891b2"
+    },
+    {
+      "categoryId": "019b0a0a-373a-7ecd-9ef0-2bceb8fc38cb",
+      "title": "Health",
+      "subtitle": "",
+      "description": "",
+      "confidentiality": 3,
+      "sortOrder": 12,
+      "icon": "stethoscope",
+      "color": "#be123c"
+    },
+    {
+      "categoryId": "019b0a0a-375d-798c-9215-8d0aa3717525",
+      "title": "Community",
+      "subtitle": "Volunteering and giving back",
+      "description": "",
+      "confidentiality": 1,
+      "sortOrder": 13,
+      "icon": "hand-heart",
+      "color": "#4d7c0f"
+    }
+  ]
+}

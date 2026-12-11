@@ -115,11 +115,17 @@ Point it at your own data by copying `.env.example` (the one beside `compose.yam
 PICTURA_VITA_TIMELINES_DIR=/path/to/my-timelines
 ```
 
-Your real timelines are identity-grade data and belong **outside** the working copy — see [Why the data never leaves the machine](#why-the-data-never-leaves-the-machine). The default, `./data`, is gitignored and is there for the sample:
+Your real timelines are identity-grade data and belong **outside** the working copy — see [Why the data never leaves the machine](#why-the-data-never-leaves-the-machine). The default, `./data`, is gitignored and is there for the sample data.
+
+#### Running with the sample data
+
+To try the app without any data of your own, copy the sample timelines into `./data` and point Compose at it:
 
 ```bash
-cp -R src/Pictura.Vita.Data/test/timelines/* data/
+cp -R src/Pictura.Vita.Data/test/timelines/* data/ && PICTURA_VITA_TIMELINES_DIR=./data docker compose up --build
 ```
+
+That gives you two timelines: *Andrew Kessler's Timeline*, a fabricated but realistic life with narratives, made for demos, and *Alberta Jones' Timeline*, which is lorem ipsum. The variable set on the command line wins over `.env`, so this works even when your `.env` points at your real timelines, and it leaves them alone. The app edits the copies in `./data`, never the checked-in originals. Run the `cp` again to reset the sample to its original state.
 
 The front-end container runs the Vite dev server against the bind-mounted source, so editing a file on the host still hot-reloads the browser. Editing back-end code does not: rebuild with `docker compose up --build api`.
 

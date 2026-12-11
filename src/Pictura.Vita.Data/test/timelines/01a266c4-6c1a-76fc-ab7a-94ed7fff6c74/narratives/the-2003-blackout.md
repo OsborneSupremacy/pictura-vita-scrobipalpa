@@ -1,0 +1,9 @@
+I was two months out of Ohio State and filling the gap before my start date at MIC by working one last summer at Frank's Hardware. It was a Thursday, hot, and slow. A little after four the overhead lights went out, the register went dark, and the radio behind the counter died mid-song.
+
+We assumed it was just us. Frank went out to look at the transformer on the pole and came back saying the traffic light at the corner was out too. Then a customer came in and said his brother had called from Cleveland and it was out there as well. That was the first hint it was bigger than a squirrel.
+
+Within an hour the store was full. We sold every flashlight we had, every D battery, every bag of ice out of the freezer case before it could melt, and all four generators — two of them to people who had never run one and wanted me to explain it in the parking lot. Frank kept a hand-crank adding machine in the back from the 1970s and we did the whole afternoon on paper receipts. He would not take credit cards "on faith," so people wrote checks for $6.49.
+
+Around eight Frank told me to go home and check on Mom and Dad. Maple Drive was pitch black. Dad had the camp stove out on the back patio and was cooking every piece of meat in the freezer before it spoiled, so we ate pork chops, bratwurst, and a pound of shrimp at ten o'clock at night by lantern light. Rachel was home from Kent for the summer and we played euchre on the porch until one in the morning. I remember how many stars there were.
+
+The power came back sometime the next afternoon. The news said fifty million people had lost it, and that it had started with a utility in northern Ohio — less than a hundred miles from where I was standing selling batteries. Frank said it was the best single day the store ever had. He gave me a $50 bonus in cash and told me not to tell anyone, which I am now doing.
