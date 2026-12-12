@@ -1,7 +1,7 @@
 # Original Version Spec — Pictura Vita v1 (BioGraphXweb2)
 
 > Reference document for reimplementing v1 timeline rendering in this repo.
-> Written for an AI agent working in `pictura-vita-scrobipalpa`; not a user-facing doc.
+> Written for an AI agent working in `pictura-vita`; not a user-facing doc.
 >
 > **Source archive (read-only, not deployed):**
 > `~/Library/Mobile Documents/com~apple~CloudDocs/docs/Archive/projects/BioGraphX/BioGraphXweb2`

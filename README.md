@@ -4,9 +4,6 @@ A visual CV — the big picture of a life, drawn as a horizontally scaled timeli
 
 You record **episodes** (jobs, homes, relationships, illnesses, cars, speeding tickets, trips, anything with a date), tag each with one or more **categories**, and the application draws one horizontal band per category across a shared time axis. Everything is width-proportional: an episode's pixel width is its duration as a fraction of the whole timeline. Click a bar for details, zoom into an axis increment or a single episode, filter by category or by audience.
 
-> [!NOTE]
-> The repository is named `pictura-vita-scrobipalpa`; `scrobipalpa` is a nonsense word added only to make the repository name unique. The application is **Pictura Vita**.
-
 ---
 
 ## Where it came from
