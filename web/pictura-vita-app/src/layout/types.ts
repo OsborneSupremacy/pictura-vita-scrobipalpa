@@ -155,13 +155,19 @@ export interface TimeItem {
    */
   supplementOf: string | null;
   /**
-   * Index of the era rail holding the bar this callout points at. Eras are packed onto as
-   * many rails as overlap demands, so the bar is not always on the rail nearest the
-   * callout; a connector has to cross the rails in between to reach it. Null when there is
-   * no specific target (a real incident marks a date, not a span).
+   * Index of the era rail this callout's connector ends on. Eras are packed onto as many
+   * rails as overlap demands, so the target is not always the rail nearest the callout; a
+   * connector has to cross the rails in between to reach it. For a supplement it is the
+   * rail holding its own bar. For a real incident it is the nearest rail, from the
+   * callout's side, with something drawn under its date. Null only on an item that is not
+   * a callout.
    */
   targetRailIndex: number | null;
-  /** A synthetic full-width era, drawn when a category has incidents but no eras. */
+  /**
+   * A synthetic full-width era standing in for the category. Drawn as a rail of its own
+   * when a category has incidents but no eras, and as a rail's underlay (see
+   * `Rail.reference`) when some callout would otherwise point at empty space.
+   */
   reference: boolean;
   /**
    * File name of the thumbnail to draw in this box, or null for none.
@@ -184,7 +190,8 @@ export interface Rail {
    * A full-width bar drawn *behind* this rail's items rather than among them, or null.
    *
    * Set on a rail of nothing but slivers, which carry no label and would otherwise read as
-   * loose stripes with nothing joining them. It is outside `items` because the widths in a
+   * loose stripes with nothing joining them. Also set on a band's top era rail when an
+   * incident's date has no bar under it on any rail, so its connector has somewhere to land. It is outside `items` because the widths in a
    * rail sum across the window: a bar spanning the window cannot also be one of them.
    */
   reference: TimeItem | null;

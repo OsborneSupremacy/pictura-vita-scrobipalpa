@@ -136,8 +136,8 @@ export function DetailPanel({
     if (!episode) {
       return (
         <p className="muted">
-          A reference bar, drawn because nothing in this category is wide enough to carry
-          the band on its own.
+          A reference bar for the category, drawn so that every callout in it has a bar to
+          point at.
         </p>
       );
     }

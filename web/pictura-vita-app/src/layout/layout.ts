@@ -316,6 +316,29 @@ function packRails(
   }));
 }
 
+/** True when something on the rail is drawn under `date`: a bar, or the rail's underlay. */
+function railCovers(rail: Rail, date: DayNumber): boolean {
+  return (
+    rail.reference !== null ||
+    rail.items.some(item => item.kind !== 'placeholder' && item.start <= date && date <= item.end)
+  );
+}
+
+/**
+ * The era rail a connector coming from `direction`'s side should end on: the nearest one
+ * with something drawn under `date`. Falls back to the rail it would have reached anyway
+ * (the top for a callout above the band, the bottom for one below) when nothing is, which
+ * only happens if the band has no reference bar to catch it.
+ */
+function landingRail(eraRails: Rail[], date: DayNumber, direction: 'down' | 'up'): number | null {
+  if (eraRails.length === 0) return null;
+
+  const order = eraRails.map((_, index) => index);
+  if (direction === 'up') order.reverse();
+
+  return order.find(index => railCovers(eraRails[index]!, date)) ?? order[0]!;
+}
+
 function buildBand(
   category: LayoutCategory,
   episodes: LayoutEpisode[],
@@ -368,9 +391,26 @@ function buildBand(
       ? buildReferenceItem(category, scale)
       : null;
 
-  const eraRails = underlay
+  const slivered = underlay
     ? packedEras.map(rail => ({ ...rail, reference: underlay }))
     : packedEras;
+
+  // A callout's connector has to end on a bar. When a band has eras, but nothing on any
+  // era rail sits under the date one of its incidents marks, the connector would stop in
+  // empty space, so the band gets a reference bar laid under its top rail for those
+  // connectors to land on.
+  const strays = visible.some(
+    episode =>
+      episode.kind === 'incident' &&
+      !slivered.some(rail => railCovers(rail, clamp(episode.start, scale.floor, scale.ceiling)))
+  );
+
+  const eraRails =
+    strays && slivered.length > 0 && slivered[0]!.reference === null
+      ? slivered.map((rail, index) =>
+          index === 0 ? { ...rail, reference: buildReferenceItem(category, scale) } : rail
+        )
+      : slivered;
 
   const eraRailByEpisode = new Map<string, number>();
   eraRails.forEach((rail, index) => {
@@ -394,7 +434,25 @@ function buildBand(
 
   incidentItems.sort((a, b) => a.start - b.start || a.key.localeCompare(b.key));
 
-  const incidentRails = packRails(incidentItems, 'incident', scale, `${category.categoryId}-incident`);
+  // Incident rails alternate above and below the band, as the original did. A real
+  // incident's connector reaches for the nearest era rail, from its own side, that has a bar
+  // under its date: crossing a gap to reach a bar beats stopping short in the gap.
+  const incidentRails = packRails(
+    incidentItems,
+    'incident',
+    scale,
+    `${category.categoryId}-incident`
+  ).map((rail, index) => {
+    const direction = index % 2 === 0 ? 'down' : 'up';
+    return {
+      ...rail,
+      items: rail.items.map(item =>
+        item.kind === 'incident' && item.supplementOf === null && item.anchor !== null
+          ? { ...item, targetRailIndex: landingRail(eraRails, item.anchor, direction) }
+          : item
+      )
+    };
+  });
 
   return {
     categoryId: category.categoryId,
@@ -404,7 +462,6 @@ function buildBand(
     color: category.color,
     colorIndex,
     eraRails,
-    // Incident rails alternate above and below the band, as the original did.
     incidentRailsAbove: incidentRails.filter((_, index) => index % 2 === 0),
     incidentRailsBelow: incidentRails.filter((_, index) => index % 2 === 1)
   };

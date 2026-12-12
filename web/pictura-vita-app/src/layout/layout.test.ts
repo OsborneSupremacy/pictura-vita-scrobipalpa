@@ -230,7 +230,7 @@ describe('narrow eras', () => {
     expect(new Set(callouts.map(c => c.targetRailIndex))).toEqual(new Set([0, 1, 2]));
   });
 
-  it('leaves a real incident without an era target', () => {
+  it('points a lone incident at the reference bar it gets', () => {
     const layout = buildLayout({
       categories: [category('work', 0)],
       episodes: [episode({ kind: 'incident', start: day('2005-06-15') })],
@@ -239,7 +239,7 @@ describe('narrow eras', () => {
     });
 
     const callout = layout.bands[0]!.incidentRailsAbove.flatMap(drawn)[0]!;
-    expect(callout.targetRailIndex).toBeNull();
+    expect(callout.targetRailIndex).toBe(0);
   });
 
   it('leaves a wide era alone', () => {
@@ -447,6 +447,84 @@ describe('a rail of nothing but slivers', () => {
 
     expect(band.eraRails).toHaveLength(2);
     expect(band.eraRails.every(rail => rail.reference === null)).toBe(true);
+  });
+});
+
+describe('callouts with no bar under them', () => {
+  const era = (start: string, end: string) => episode({ start: day(start), end: day(end) });
+  const moment = (date: string) => episode({ start: day(date), kind: 'incident' });
+
+  const build = (episodes: LayoutEpisode[]) =>
+    buildLayout({
+      categories: [category('work', 0)],
+      episodes,
+      ...WINDOW,
+      totalWidth: 1000
+    }).bands[0]!;
+
+  const callouts = (band: ReturnType<typeof build>) =>
+    [...band.incidentRailsAbove, ...band.incidentRailsBelow].flatMap(drawn);
+
+  it('lays a reference bar under the top rail when an incident falls in a gap', () => {
+    const band = build([era('2006-01-01', '2009-12-31'), moment('2001-06-15')]);
+
+    expect(band.eraRails).toHaveLength(1);
+    const reference = band.eraRails[0]!.reference!;
+    expect(reference).not.toBeNull();
+    expect(reference.reference).toBe(true);
+    expect(reference.width).toBeCloseTo(1000, 6);
+    expect(callouts(band)[0]!.targetRailIndex).toBe(0);
+  });
+
+  it('draws no reference bar when every incident lands on a bar', () => {
+    const band = build([era('2001-01-01', '2009-12-31'), moment('2004-06-15')]);
+
+    expect(band.eraRails.every(rail => rail.reference === null)).toBe(true);
+  });
+
+  it('counts a bar on any rail, not only the nearest', () => {
+    // The incident's date is a gap on the top rail but inside the bar on the second, so the
+    // connector crosses the gap instead of the band growing a reference bar.
+    const band = build([
+      era('2000-01-01', '2002-12-31'),
+      era('2002-06-01', '2006-12-31'),
+      era('2007-01-01', '2009-12-31'),
+      moment('2005-06-15')
+    ]);
+
+    expect(band.eraRails).toHaveLength(2);
+    const date = day('2005-06-15');
+    expect(drawn(band.eraRails[0]!).some(item => item.start <= date && date <= item.end)).toBe(
+      false
+    );
+    expect(band.eraRails.every(rail => rail.reference === null)).toBe(true);
+    expect(callouts(band)[0]!.targetRailIndex).toBe(1);
+  });
+
+  it('sends a callout below the band to the nearest rail with a bar under it', () => {
+    // Rail 0: the long era. Rail 1: a short one that ends before the second incident. The
+    // second incident's callout is on the rail below the band, so it reaches up past the
+    // empty bottom rail to the long era.
+    const band = build([
+      era('2000-01-01', '2009-12-31'),
+      era('2000-06-01', '2001-06-30'),
+      moment('2003-03-01'),
+      moment('2003-03-02')
+    ]);
+
+    expect(band.eraRails).toHaveLength(2);
+    expect(band.incidentRailsBelow).toHaveLength(1);
+    expect(drawn(band.incidentRailsBelow[0]!)[0]!.targetRailIndex).toBe(0);
+    expect(band.eraRails.every(rail => rail.reference === null)).toBe(true);
+  });
+
+  it('leaves a supplement pointing at its own bar', () => {
+    const band = build([era('2003-01-01', '2003-01-20'), moment('2007-06-15')]);
+    const supplement = callouts(band).find(item => item.supplementOf !== null)!;
+
+    expect(supplement.targetRailIndex).toBe(0);
+    // The incident in the gap still gets its bar.
+    expect(band.eraRails[0]!.reference).not.toBeNull();
   });
 });
 

@@ -75,6 +75,10 @@ Deliberate departures from the original:
 - Zoom recomputes client-side; the original refetched from the server on every zoom.
 - Bands are ordered by `Category.SortOrder` rather than by an incidental SQL `ORDER BY`.
 - Resize is coalesced to animation frames instead of relaying out on every resize event.
+- The reference bar is not only for categories without eras. Whenever an incident's date has
+  no bar under it on any era rail, the bar is laid under the band's top rail so the
+  connector does not stop in empty space. A connector also ends on the nearest rail with a
+  bar under its date, rather than always on the rail closest to the callout.
 
 ## Not yet built
 
