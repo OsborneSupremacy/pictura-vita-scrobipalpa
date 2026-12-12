@@ -4,6 +4,7 @@ A visual CV — the big picture of a life, drawn as a horizontally scaled timeli
 
 You record **episodes** (jobs, homes, relationships, illnesses, cars, speeding tickets, trips, anything with a date), tag each with one or more **categories**, and the application draws one horizontal band per category across a shared time axis. Everything is width-proportional: an episode's pixel width is its duration as a fraction of the whole timeline. Click a bar for details, zoom into an axis increment or a single episode, filter by category or by audience.
 
+> [!NOTE]
 > The repository is named `pictura-vita-scrobipalpa`; `scrobipalpa` is a nonsense word added only to make the repository name unique. The application is **Pictura Vita**.
 
 ---
@@ -71,7 +72,7 @@ Hosting is not ruled out forever, but only in a shape where real timeline data s
 
 **A timeline is a folder.** It is named for the timeline's id, and everything belonging to that timeline is inside it:
 
-```
+```text
 timelines/
   01979e65-0ab5-7a48-85d5-968f1be9f671/
     data.v1.json      the episodes, the categories, the timeline info — the source of truth
@@ -89,13 +90,17 @@ Prose is a file rather than a JSON field for reasons that are not the reasons im
 
 Until 2026-09-02 there was instead a single `timeline-data.json` holding every timeline at once, with `images/` and `narratives/` beside it keyed by timeline id — so "one portable folder" was a claim the layout did not actually support. `Pictura.Vita.Migration` converts one to the other, non-destructively; see [docs/data-store.md](docs/data-store.md).
 
-**The spreadsheet is history.** Until 2026-08-30 the Excel workbook was authoritative and the JSON was regenerated from it by `Pictura.Vita.Excel.Importer`. That reversed when editing moved into the app: the workbook has no column for image names, category icons and colours, or confidentiality, so keeping it authoritative would mean losing all of that on every import. The importer still builds, but running it against your real timelines is now **destructive** — it replaces the timeline it previously wrote. Treat it as a one-off migration tool that has already done its job. Details, and the escape hatch if it is ever needed again, are in [docs/data-store.md](docs/data-store.md).
+**The spreadsheet is history.** Until 2026-08-30 the Excel workbook was authoritative and the JSON was regenerated from it by `Pictura.Vita.Excel.Importer`. That reversed when editing moved into the app: the workbook has no column for image names, category icons and colours, or confidentiality, so keeping it authoritative would mean losing all of that on every import.
+
+> [!WARNING]
+> The importer still builds, but running it against your real timelines is now **destructive** — it replaces the timeline it previously wrote. Treat it as a one-off migration tool that has already done its job. Details, and the escape hatch if it is ever needed again, are in [docs/data-store.md](docs/data-store.md).
 
 ---
 
 ## Running it
 
-**Two processes are required** either way. The dev server alone shows "Cannot reach the Pictura Vita API".
+> [!IMPORTANT]
+> **Two processes are required** either way. The dev server alone shows "Cannot reach the Pictura Vita API".
 
 ### With Docker
 
@@ -111,11 +116,12 @@ The app is then at <http://127.0.0.1:5173>, proxying `/api/*` to the API contain
 
 Point it at your own data by copying `.env.example` (the one beside `compose.yaml`, not the API's) to `.env`:
 
-```bash
+```dotenv
 PICTURA_VITA_TIMELINES_DIR=/path/to/my-timelines
 ```
 
-Your real timelines are identity-grade data and belong **outside** the working copy — see [Why the data never leaves the machine](#why-the-data-never-leaves-the-machine). The default, `./data`, is gitignored and is there for the sample data.
+> [!CAUTION]
+> Your real timelines are identity-grade data and belong **outside** the working copy — see [Why the data never leaves the machine](#why-the-data-never-leaves-the-machine). The default, `./data`, is gitignored and is there for the sample data.
 
 #### Running with the sample data
 
@@ -129,7 +135,10 @@ That gives you two timelines: *Andrew Kessler's Timeline*, a fabricated but real
 
 The front-end container runs the Vite dev server against the bind-mounted source, so editing a file on the host still hot-reloads the browser. Editing back-end code does not: rebuild with `docker compose up --build api`.
 
-Two things are worth knowing. The published ports are the same ones a direct run uses, so Compose will refuse to start if `dotnet run` or `npm run dev` is already holding them — run one or the other, not both. And thumbnails are cached in a named Docker volume rather than in your data directory, so they survive a restart; `docker compose down -v` discards them and they are regenerated on demand.
+> [!NOTE]
+> The published ports are the same ones a direct run uses, so Compose will refuse to start if `dotnet run` or `npm run dev` is already holding them — run one or the other, not both.
+
+Thumbnails are cached in a named Docker volume rather than in your data directory, so they survive a restart; `docker compose down -v` discards them and they are regenerated on demand.
 
 ### Directly
 
@@ -143,7 +152,10 @@ npm --prefix web/pictura-vita-app run dev
 
 Same addresses as above.
 
-Before the first run, copy `src/Pictura.Vita.Api/.env.example` to `.env` and set `TIMELINES_ROOT_PATH`. Point it at `src/Pictura.Vita.Data/bin/Debug/net10.0/test/timelines` to try it on the sample data without any of your own — the build refreshes that copy every time, so writes never dirty the checked-in one. An unset value, or a directory that does not exist, fails at startup with an explicit message rather than quietly serving an empty table of contents; an *empty* directory is fine, and is what a first run looks like. The API loads `.env` with `overwriteExistingVars: false`, so a value exported in your shell **wins** over the file — which is what makes `TIMELINES_ROOT_PATH=/tmp/scratch dotnet run …` a safe way to point a run at throwaway data without touching your `.env`. That is also how Compose configures the container, which is why the API's `.env` is deliberately kept out of the image.
+Before the first run, copy `src/Pictura.Vita.Api/.env.example` to `.env` and set `TIMELINES_ROOT_PATH`. Point it at `src/Pictura.Vita.Data/bin/Debug/net10.0/test/timelines` to try it on the sample data without any of your own — the build refreshes that copy every time, so writes never dirty the checked-in one. An unset value, or a directory that does not exist, fails at startup with an explicit message rather than quietly serving an empty table of contents; an *empty* directory is fine, and is what a first run looks like.
+
+> [!TIP]
+> The API loads `.env` with `overwriteExistingVars: false`, so a value exported in your shell **wins** over the file — which is what makes `TIMELINES_ROOT_PATH=/tmp/scratch dotnet run …` a safe way to point a run at throwaway data without touching your `.env`. That is also how Compose configures the container, which is why the API's `.env` is deliberately kept out of the image.
 
 Tests: `dotnet test src/Pictura.Vita.slnx` for the back end, `npm --prefix web/pictura-vita-app test` for the layout engine. Both run on the host; there is no container for them.
 
@@ -151,7 +163,7 @@ Tests: `dotnet test src/Pictura.Vita.slnx` for the back end, `npm --prefix web/p
 
 ## Layout
 
-```
+```text
 compose.yaml                      Both processes in containers (see "Running it")
 data/                             Default mount point for the timelines directory; gitignored
 src/                              .NET solution
