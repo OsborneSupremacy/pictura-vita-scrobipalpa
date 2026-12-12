@@ -71,7 +71,7 @@ Hosting is not ruled out forever, but only in a shape where real timeline data s
 
 ```text
 timelines/
-  01979e65-0ab5-7a48-85d5-968f1be9f671/
+  01a266c4-6c1a-76fc-ab7a-94ed7fff6c74/
     data.v1.json      the episodes, the categories, the timeline info — the source of truth
     images/           the episode pictures
     narratives/       the long-form Markdown account of an episode
@@ -128,7 +128,7 @@ To try the app without any data of your own, copy the sample timelines into `./d
 cp -R src/Pictura.Vita.Data/test/timelines/* data/ && PICTURA_VITA_TIMELINES_DIR=./data docker compose up --build
 ```
 
-That gives you two timelines: *Andrew Kessler's Timeline*, a fabricated but realistic life with narratives, made for demos, and *Alberta Jones' Timeline*, which is lorem ipsum. The variable set on the command line wins over `.env`, so this works even when your `.env` points at your real timelines, and it leaves them alone. The app edits the copies in `./data`, never the checked-in originals. Run the `cp` again to reset the sample to its original state.
+That gives you two timelines, both fabricated but realistic lives with narratives, made for demos: *Andrew Kessler's Timeline*, a chemical engineer in his forties from Ohio, and *Camille Reyes' Timeline*, a nurse practitioner in her thirties from Arizona. Each timeline keeps its own categories, so the two are set up differently. The variable set on the command line wins over `.env`, so this works even when your `.env` points at your real timelines, and it leaves them alone. The app edits the copies in `./data`, never the checked-in originals. Run the `cp` again to reset the sample to its original state.
 
 The front-end container runs the Vite dev server against the bind-mounted source, so editing a file on the host still hot-reloads the browser. Editing back-end code does not: rebuild with `docker compose up --build api`.
 

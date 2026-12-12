@@ -9,7 +9,7 @@ inside it:
 
 ```
 <timelines root>/
-  01979e65-0ab5-7a48-85d5-968f1be9f671/
+  01a266c4-6c1a-76fc-ab7a-94ed7fff6c74/
     data.v1.json        the episodes, the categories and the timeline info
     images/             the episode pictures (see image-support.md)
     narratives/         the long-form prose (see narrative-support.md)

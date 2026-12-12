@@ -1,0 +1,2155 @@
+{
+  "timelineId": "01a26b0c-bba2-748d-8ddf-caf0f9efa36f",
+  "timelineInfo": {
+    "title": "Camille Reyes' Timeline",
+    "subtitle": "Tucson, Denver and Fort Collins",
+    "timelineSubject": {
+      "subjectType": 0,
+      "organization": {
+        "name": "",
+        "obfuscateDates": false,
+        "startPrecision": 0,
+        "start": "0001-01-01",
+        "endPrecision": 0,
+        "end": "9999-12-31",
+        "ongoing": true
+      },
+      "person": {
+        "nameParts": [
+          "Camille",
+          "Reyes"
+        ],
+        "obfuscateDates": false,
+        "birthPrecision": 0,
+        "birth": "1990-08-17",
+        "deathPrecision": 0,
+        "death": "9999-12-31",
+        "living": true
+      }
+    },
+    "start": "1990-08-17",
+    "end": "9999-12-31",
+    "ongoing": true
+  },
+  "episodes": [
+    {
+      "episodeId": "01a26b0c-bcf3-71a0-8320-9c3deb00441b",
+      "confidentiality": 0,
+      "title": "Born",
+      "subtitle": "Tucson Medical Center",
+      "description": "8 lbs 2 oz, in the middle of a 109-degree week. Dad drove Mom to the hospital in a Datsun with no air conditioning and has never stopped bringing it up.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "1990-08-17",
+      "endPrecision": 0,
+      "end": "1990-08-17",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bbcd-79de-8a9b-c33ea37e3254"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-be6f-7dfa-80b6-799c84caaa5c",
+      "confidentiality": 0,
+      "title": "4417 E. Calle Ocotillo",
+      "subtitle": "Tucson, AZ",
+      "description": "Single-story block house on the east side, with a citrus tree that put out more grapefruit than any family could eat.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "1990-08-17",
+      "endPrecision": 0,
+      "end": "2008-08-21",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bbf0-7da6-bdba-a6cb3b5e672e"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-bd06-7680-a941-10431ddad520",
+      "confidentiality": 0,
+      "title": "Mateo born",
+      "subtitle": "Little brother",
+      "description": "I was two and a half and asked if we could return him. Now he's the one who does my taxes.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "1993-02-02",
+      "endPrecision": 0,
+      "end": "1993-02-02",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bbcd-79de-8a9b-c33ea37e3254"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-bf2c-76a6-ba6f-2c2e4961777d",
+      "confidentiality": 0,
+      "title": "Kellond Elementary",
+      "subtitle": "Tucson, AZ",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "1995-08-01",
+      "endPrecision": 2,
+      "end": "2002-05-31",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bc12-7607-9197-5effeac0b34e"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c3db-7eae-87bf-cbd2ceea34dc",
+      "confidentiality": 0,
+      "title": "Chispa",
+      "subtitle": "Family dog",
+      "description": "Chihuahua mix with opinions. Bit the mailman twice and Mateo once.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 3,
+      "start": "1996-01-01",
+      "endPrecision": 2,
+      "end": "2009-04-30",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bcb7-7605-97c6-e9c610ee7cdc",
+        "01a26b0c-bbcd-79de-8a9b-c33ea37e3254"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c196-7a77-bbf1-b77e0e20cefa",
+      "confidentiality": 0,
+      "title": "Broken wrist",
+      "subtitle": "The monkey bars at Kellond",
+      "description": "Green cast, signed by the whole second grade.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "1998-04-14",
+      "endPrecision": 0,
+      "end": "1998-04-14",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bc63-7db1-845b-3e5ea8f28312"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-bd24-7c52-9c54-b225ffc7717b",
+      "confidentiality": 0,
+      "title": "Abuela Lupe lives with us",
+      "subtitle": "After Abuelo died",
+      "description": "She took over the back bedroom and the kitchen. Every tortilla I have eaten since has been a disappointment.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "1999-03-01",
+      "endPrecision": 2,
+      "end": "2004-06-30",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bbcd-79de-8a9b-c33ea37e3254"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c340-7dc9-937f-2fe2be8c91f6",
+      "confidentiality": 0,
+      "title": "Rocky Point",
+      "subtitle": "Puerto Peñasco",
+      "description": "Every summer growing up. This is the year Mateo got stung by a jellyfish.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2000-07-03",
+      "endPrecision": 0,
+      "end": "2000-07-09",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bca9-7bce-b879-54edc4a14d57",
+        "01a26b0c-bbcd-79de-8a9b-c33ea37e3254"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c1bc-7c1e-a295-72737ae4f710",
+      "confidentiality": 0,
+      "title": "Tonsils out",
+      "subtitle": "",
+      "description": "Two weeks of popsicles.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2001-07-10",
+      "endPrecision": 0,
+      "end": "2001-07-10",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bc63-7db1-845b-3e5ea8f28312"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-bf45-75e6-a83e-59ae3e982efe",
+      "confidentiality": 0,
+      "title": "Magee Middle School",
+      "subtitle": "Tucson, AZ",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "2002-08-01",
+      "endPrecision": 2,
+      "end": "2004-05-31",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bc12-7607-9197-5effeac0b34e"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c31f-70fc-9f56-98dd77c9ef1a",
+      "confidentiality": 0,
+      "title": "School mariachi",
+      "subtitle": "Magee, then Sabino",
+      "description": "Violin, and one disastrous year of singing. We played the Tucson International Mariachi Conference three times.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "2002-08-01",
+      "endPrecision": 2,
+      "end": "2008-05-31",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bc83-7aa7-ac5c-af99cb7589f5"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c314-7ed4-819e-63413222b8d5",
+      "confidentiality": 0,
+      "title": "Abuela's violin",
+      "subtitle": "A gift",
+      "description": "She handed me Abuelo's violin the day I started mariachi class and told me not to embarrass him.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "abuelas-violin.md",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2002-08-19",
+      "endPrecision": 0,
+      "end": "2002-08-19",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bc83-7aa7-ac5c-af99cb7589f5",
+        "01a26b0c-bbcd-79de-8a9b-c33ea37e3254"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c1c3-7da5-b7e8-fa9d196aff7c",
+      "confidentiality": 0,
+      "title": "Braces",
+      "subtitle": "",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "2003-03-01",
+      "endPrecision": 2,
+      "end": "2005-06-30",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bc63-7db1-845b-3e5ea8f28312"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-bd37-7827-ab60-6204b2df7f5c",
+      "confidentiality": 3,
+      "title": "Mom and Dad separate",
+      "subtitle": "",
+      "description": "Amicable, as these things go. Dad got an apartment ten minutes away and every other weekend.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "2003-06-01",
+      "endPrecision": 2,
+      "end": "2003-06-30",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bbcd-79de-8a9b-c33ea37e3254"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-bf6a-7f06-afc4-7cb1e81ac7ca",
+      "confidentiality": 0,
+      "title": "Sabino High School",
+      "subtitle": "Tucson, AZ",
+      "description": "National Honor Society, cross country and mariachi. Graduated 14th of 380.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "2004-08-01",
+      "endPrecision": 0,
+      "end": "2008-05-22",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bc12-7607-9197-5effeac0b34e"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-bfc9-7f2e-9954-0b2b3e71df00",
+      "confidentiality": 0,
+      "title": "Raspados counter",
+      "subtitle": "Neighborhood snow-cone stand",
+      "description": "Minimum wage, plus all the chamoy I could eat.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "2005-06-01",
+      "endPrecision": 2,
+      "end": "2006-08-31",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bc27-7824-9920-c43a95548273"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c266-7277-b6f9-76ee406b489d",
+      "confidentiality": 0,
+      "title": "Cross country",
+      "subtitle": "Sabino High School",
+      "description": "Never fast, but I never missed a practice either.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "2005-08-01",
+      "endPrecision": 2,
+      "end": "2007-11-30",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bc7b-7186-93d6-e6e84f9f8f4b"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c082-7811-a541-e0a7ddc2e24b",
+      "confidentiality": 0,
+      "title": "Lifeguard & CPR",
+      "subtitle": "American Red Cross",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "2006-04-01",
+      "endPrecision": 2,
+      "end": "2008-08-31",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bc45-77df-8781-33208c8c662b"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-bfce-7b5a-9409-0bbaef9d13bc",
+      "confidentiality": 0,
+      "title": "Lifeguard",
+      "subtitle": "City of Tucson pools",
+      "description": "Three summers. Pulled out two kids and one very embarrassed grandfather.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "2006-05-01",
+      "endPrecision": 0,
+      "end": "2008-08-15",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bc27-7824-9920-c43a95548273"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c43f-7537-ac88-02ceae3cf2d2",
+      "confidentiality": 0,
+      "title": "1998 Honda Civic",
+      "subtitle": "Hand-me-down from Dad",
+      "description": "Silver, 160,000 miles, a cassette deck, and a tape adapter that lived in it permanently.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2006-08-28",
+      "endPrecision": 2,
+      "end": "2011-08-31",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bcc2-7d2c-a4a6-b92cea8ea4c5"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c091-7d39-b639-ce47edaca1cf",
+      "confidentiality": 0,
+      "title": "Driver's license",
+      "subtitle": "Arizona, then Colorado",
+      "description": "Passed on the second try. I bumped the cone on the parallel park the first time.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2006-08-28",
+      "endPrecision": 0,
+      "end": "9999-12-31",
+      "indefinite": true,
+      "categoryIds": [
+        "01a26b0c-bc45-77df-8781-33208c8c662b"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-bde0-7475-86b9-7d54fd366481",
+      "confidentiality": 0,
+      "title": "Tyler",
+      "subtitle": "High school boyfriend",
+      "description": "Drove a lifted Tacoma and was very serious about it.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "2006-10-01",
+      "endPrecision": 2,
+      "end": "2008-08-31",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bbd0-75dc-a17f-76ff154fc542"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c347-7a3d-8017-2e6866b0a3bd",
+      "confidentiality": 0,
+      "title": "Christmas in Guadalajara",
+      "subtitle": "Abuela's family",
+      "description": "Twenty-two cousins, two weeks, and one bathroom between all of us.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2006-12-20",
+      "endPrecision": 0,
+      "end": "2007-01-03",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bca9-7bce-b879-54edc4a14d57",
+        "01a26b0c-bbcd-79de-8a9b-c33ea37e3254"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-bd5b-7c4e-a788-c143f7b03355",
+      "confidentiality": 0,
+      "title": "Mom marries Gary",
+      "subtitle": "St. Augustine Cathedral",
+      "description": "Gary is a retired machinist who fixes everything and talks to nobody. Mateo and I were both in the wedding.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2007-10-13",
+      "endPrecision": 0,
+      "end": "2007-10-13",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bbcd-79de-8a9b-c33ea37e3254"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c460-77c9-853e-126c975e6a5d",
+      "confidentiality": 0,
+      "title": "Stuck in the wash",
+      "subtitle": "Rillito River crossing",
+      "description": "Drove the Civic into a running wash during a monsoon. The tow truck driver called me \"mija\" in a tone I did not appreciate.",
+      "url": "https://en.wikipedia.org/wiki/Stupid_Motorist_Law",
+      "urlDescription": "Arizona's Stupid Motorist Law",
+      "imageName": "",
+      "narrativeName": "stupid-motorist.md",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2008-07-27",
+      "endPrecision": 0,
+      "end": "2008-07-27",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bcc2-7d2c-a4a6-b92cea8ea4c5",
+        "01a26b0c-bbab-7287-a2db-9437e6279ef0"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-be87-7357-9479-85d6fff0dc32",
+      "confidentiality": 0,
+      "title": "Freshman dorm",
+      "subtitle": "Flagstaff, AZ",
+      "description": "First time I'd ever seen snow stick. I walked to my 8 a.m. class in sneakers and learned.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2008-08-22",
+      "endPrecision": 0,
+      "end": "2009-05-08",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bbf0-7da6-bdba-a6cb3b5e672e"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-bf8c-7ef4-80dd-50e642fdd2d5",
+      "confidentiality": 0,
+      "title": "Northern Arizona University",
+      "subtitle": "BSN, Nursing",
+      "description": "Got into the nursing program on my second try. Spent my clinicals mostly in the ER and knew by the second week that that's where I belonged.",
+      "url": "https://nau.edu/nursing/",
+      "urlDescription": "NAU School of Nursing",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2008-08-25",
+      "endPrecision": 0,
+      "end": "2012-05-11",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bc12-7607-9197-5effeac0b34e"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-be9e-754e-a8aa-2f2f7c5f5dc8",
+      "confidentiality": 0,
+      "title": "Apartment on Butler Ave",
+      "subtitle": "Flagstaff, AZ",
+      "description": "Three roommates, two bedrooms and one bathroom, for three years.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "2009-08-01",
+      "endPrecision": 2,
+      "end": "2012-05-31",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bbf0-7da6-bdba-a6cb3b5e672e"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c445-7c7e-bc04-57eac024b13e",
+      "confidentiality": 0,
+      "title": "Speeding ticket",
+      "subtitle": "I-17, Camp Verde",
+      "description": "71 in a 55, where the limit drops. Took the defensive-driving class.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2009-11-22",
+      "endPrecision": 0,
+      "end": "2009-11-22",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bcc2-7d2c-a4a6-b92cea8ea4c5"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-be02-7d2d-846d-eda2d4a2638c",
+      "confidentiality": 0,
+      "title": "Marcus",
+      "subtitle": "College boyfriend",
+      "description": "Four years together, seven months engaged. We called it off over a lease in Phoenix that I signed and he didn't. Probably the right call.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "2010-02-01",
+      "endPrecision": 2,
+      "end": "2014-01-31",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bbd0-75dc-a17f-76ff154fc542"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-bfdf-79ac-863d-a1442fc34149",
+      "confidentiality": 0,
+      "title": "CNA",
+      "subtitle": "Pine Ridge Care Center, Flagstaff",
+      "description": "Weekend nights through nursing school. It taught me more about bedside care than any class did.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "2010-05-01",
+      "endPrecision": 2,
+      "end": "2012-05-31",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bc27-7824-9920-c43a95548273"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c36b-7047-942c-51851a7e2c90",
+      "confidentiality": 0,
+      "title": "Guatemala",
+      "subtitle": "Medical brigade",
+      "description": "Two weeks of clinics in the Western Highlands with NAU's nursing program.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "guatemala.md",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2011-06-04",
+      "endPrecision": 0,
+      "end": "2011-06-18",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bca9-7bce-b879-54edc4a14d57",
+        "01a26b0c-bcea-7018-bd2f-5697e7a459e6"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c4e1-7a91-a436-55f29254715b",
+      "confidentiality": 0,
+      "title": "The 2011 haboob",
+      "subtitle": "Phoenix",
+      "description": "Visiting Marcus's parents when a dust wall a mile high rolled across the city. We watched from the patio until it hit, then from the bathroom.",
+      "url": "https://en.wikipedia.org/wiki/July_2011_Phoenix_dust_storm",
+      "urlDescription": "July 2011 Phoenix dust storm",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2011-07-05",
+      "endPrecision": 0,
+      "end": "2011-07-05",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bbab-7287-a2db-9437e6279ef0"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c474-71ed-bf88-0542e9a2ff9a",
+      "confidentiality": 0,
+      "title": "2011 Toyota Corolla",
+      "subtitle": "First car I bought",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "2011-09-01",
+      "endPrecision": 2,
+      "end": "2015-05-31",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bcc2-7d2c-a4a6-b92cea8ea4c5"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-beb9-73e3-8cb9-426b629c33b8",
+      "confidentiality": 0,
+      "title": "Coronado neighborhood apartment",
+      "subtitle": "Phoenix, AZ",
+      "description": "Upstairs unit in an old bungalow split into four. The swamp cooler gave up every August.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2012-06-15",
+      "endPrecision": 0,
+      "end": "2016-12-31",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bbf0-7da6-bdba-a6cb3b5e672e"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c0a6-79a5-bbb8-0b47fc29b91c",
+      "confidentiality": 0,
+      "title": "Passed the NCLEX",
+      "subtitle": "75 questions",
+      "description": "The test shuts off at 75 questions if you've clearly passed or clearly failed. I spent three days convinced it was the second one.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2012-06-28",
+      "endPrecision": 0,
+      "end": "2012-06-28",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bc45-77df-8781-33208c8c662b"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c0bd-785d-be46-c9b6d59ef04e",
+      "confidentiality": 0,
+      "title": "RN license",
+      "subtitle": "Arizona, multistate",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2012-07-02",
+      "endPrecision": 0,
+      "end": "2018-03-31",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bc45-77df-8781-33208c8c662b"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-bff9-78ce-8639-23484f89a629",
+      "confidentiality": 0,
+      "title": "ER nurse",
+      "subtitle": "St. Brendan's Medical Center, Phoenix",
+      "description": "Level I trauma center. Started on nights, moved to days after two years, and charged on weekends by the end.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2012-07-23",
+      "endPrecision": 0,
+      "end": "2016-12-16",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bc27-7824-9920-c43a95548273"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c0f6-7bd2-aaee-413fc653865d",
+      "confidentiality": 0,
+      "title": "ACLS",
+      "subtitle": "Advanced Cardiac Life Support",
+      "description": "Renewed every two years.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "2012-09-01",
+      "endPrecision": 2,
+      "end": "9999-12-31",
+      "indefinite": true,
+      "categoryIds": [
+        "01a26b0c-bc45-77df-8781-33208c8c662b"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c477-7401-8753-86b7061585e3",
+      "confidentiality": 0,
+      "title": "Fender bender",
+      "subtitle": "Seventh Street, Phoenix",
+      "description": "Rear-ended at a red light by a man who was eating cereal. Out of a bowl.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2013-02-15",
+      "endPrecision": 0,
+      "end": "2013-02-15",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bcc2-7d2c-a4a6-b92cea8ea4c5",
+        "01a26b0c-bbab-7287-a2db-9437e6279ef0"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c116-7c6f-9db2-73ed26ab9b1c",
+      "confidentiality": 0,
+      "title": "PALS",
+      "subtitle": "Pediatric Advanced Life Support",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "2013-03-01",
+      "endPrecision": 2,
+      "end": "9999-12-31",
+      "indefinite": true,
+      "categoryIds": [
+        "01a26b0c-bc45-77df-8781-33208c8c662b"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-be22-739d-9ec3-e3f9f77e7393",
+      "confidentiality": 0,
+      "title": "Engaged to Marcus",
+      "subtitle": "",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "2013-06-01",
+      "endPrecision": 2,
+      "end": "2013-12-31",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bbd0-75dc-a17f-76ff154fc542"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c278-707c-8c44-7806ad2c7480",
+      "confidentiality": 0,
+      "title": "First half marathon",
+      "subtitle": "Phoenix",
+      "description": "2:04:51. I cried at mile 11, for no particular reason.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2014-01-19",
+      "endPrecision": 0,
+      "end": "2014-01-19",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bc7b-7186-93d6-e6e84f9f8f4b"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c124-7dcc-bedc-1c32a5da51a0",
+      "confidentiality": 0,
+      "title": "TNCC",
+      "subtitle": "Trauma Nursing Core Course",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "2014-02-01",
+      "endPrecision": 2,
+      "end": "2018-02-28",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bc45-77df-8781-33208c8c662b"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c3fa-714f-8cd8-77cf1c159070",
+      "confidentiality": 0,
+      "title": "Biscuit",
+      "subtitle": "Senior beagle",
+      "description": "Adopted at nine. He came along on every travel contract and howled at every new apartment.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "2014-03-01",
+      "endPrecision": 2,
+      "end": "2019-08-31",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bcb7-7605-97c6-e9c610ee7cdc"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c4f5-71a3-94d3-0218010faaa7",
+      "confidentiality": 0,
+      "title": "The baby in triage",
+      "subtitle": "St. Brendan's ER",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "the-baby-in-triage.md",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2014-08-09",
+      "endPrecision": 0,
+      "end": "2014-08-09",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bbab-7287-a2db-9437e6279ef0",
+        "01a26b0c-bc27-7824-9920-c43a95548273"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-bd80-722d-990f-76150998bb71",
+      "confidentiality": 0,
+      "title": "Abuela Lupe dies",
+      "subtitle": "Age 86",
+      "description": "Two days after I finished a run of four night shifts. I drove down to Tucson in time to sit with her for the last afternoon.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2014-11-03",
+      "endPrecision": 0,
+      "end": "2014-11-03",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bbcd-79de-8a9b-c33ea37e3254"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c140-7da2-9e4c-c8f0f5f6e0d9",
+      "confidentiality": 0,
+      "title": "Qualified bilingual staff",
+      "subtitle": "Spanish, medical",
+      "description": "Passed the hospital's interpreter assessment. It meant I got called to every room in the department.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "2015-05-01",
+      "endPrecision": 2,
+      "end": "9999-12-31",
+      "indefinite": true,
+      "categoryIds": [
+        "01a26b0c-bc45-77df-8781-33208c8c662b"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c48b-7a42-99a9-aca7b1af8f11",
+      "confidentiality": 0,
+      "title": "2015 Subaru Outback",
+      "subtitle": "",
+      "description": "Bought for the travel contracts. Every one of them, along with Biscuit, fit in the back of it.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "2015-06-01",
+      "endPrecision": 2,
+      "end": "9999-12-31",
+      "indefinite": true,
+      "categoryIds": [
+        "01a26b0c-bcc2-7d2c-a4a6-b92cea8ea4c5"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c1e7-7fad-9e47-44c14eb74013",
+      "confidentiality": 0,
+      "title": "Stress fracture",
+      "subtitle": "Left tibia",
+      "description": "Too many miles, too fast, in the wrong shoes. Six weeks in a boot.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "2015-09-01",
+      "endPrecision": 2,
+      "end": "2015-11-30",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bc63-7db1-845b-3e5ea8f28312",
+        "01a26b0c-bc7b-7186-93d6-e6e84f9f8f4b"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c1ed-7a02-977a-5fbd0528db8c",
+      "confidentiality": 0,
+      "title": "Migraines",
+      "subtitle": "",
+      "description": "Started around 26. Mostly controlled now, unless I'm on four nights in a row.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 3,
+      "start": "2016-01-01",
+      "endPrecision": 2,
+      "end": "9999-12-31",
+      "indefinite": true,
+      "categoryIds": [
+        "01a26b0c-bc63-7db1-845b-3e5ea8f28312"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c387-7789-8a5a-27f69c49d61b",
+      "confidentiality": 0,
+      "title": "Iceland",
+      "subtitle": "Ring Road",
+      "description": "Treated myself on the way out of the ER. Eight days, one rental car, no darkness.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2016-09-10",
+      "endPrecision": 0,
+      "end": "2016-09-18",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bca9-7bce-b879-54edc4a14d57"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-bebf-7361-8fce-23e58260a6f8",
+      "confidentiality": 0,
+      "title": "Furnished rental",
+      "subtitle": "Portland, OR",
+      "description": "First travel contract. It rained 52 days out of 91, and I counted.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2017-01-07",
+      "endPrecision": 0,
+      "end": "2017-04-08",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bbf0-7da6-bdba-a6cb3b5e672e"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c009-76f4-bbff-86eb531a8480",
+      "confidentiality": 0,
+      "title": "Travel nurse",
+      "subtitle": "ER and ICU contracts",
+      "description": "Four contracts in a year. I was paid well, packed light and never learned where anyone kept the warm blankets.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2017-01-09",
+      "endPrecision": 0,
+      "end": "2018-01-26",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bc27-7824-9920-c43a95548273"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-beca-7bbe-b80e-6f8fbfe31930",
+      "confidentiality": 0,
+      "title": "Studio in South Addition",
+      "subtitle": "Anchorage, AK",
+      "description": "Extended the contract twice. Midnight sun in June, and blackout curtains I wish I'd bought on day one instead of day ten.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2017-04-15",
+      "endPrecision": 0,
+      "end": "2017-10-14",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bbf0-7da6-bdba-a6cb3b5e672e"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c3a7-7129-913a-cc6d649cc75d",
+      "confidentiality": 0,
+      "title": "Denali",
+      "subtitle": "Between Anchorage contracts",
+      "description": "Saw a grizzly from the bus, Dall sheep from the ridge, and the mountain itself for about forty minutes.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2017-07-08",
+      "endPrecision": 0,
+      "end": "2017-07-11",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bca9-7bce-b879-54edc4a14d57"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c506-7507-886e-81c68fa31d1b",
+      "confidentiality": 0,
+      "title": "The bear in the parking lot",
+      "subtitle": "Anchorage",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "the-bear-in-the-parking-lot.md",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2017-08-23",
+      "endPrecision": 0,
+      "end": "2017-08-23",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bbab-7287-a2db-9437e6279ef0"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-bedc-79bc-b8bc-bfa4add6f749",
+      "confidentiality": 0,
+      "title": "Casita off Canyon Road",
+      "subtitle": "Santa Fe, NM",
+      "description": "Last contract. I spent most of it deciding where to live next.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2017-10-21",
+      "endPrecision": 0,
+      "end": "2018-01-27",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bbf0-7da6-bdba-a6cb3b5e672e"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-befe-7cde-b695-5559c3823776",
+      "confidentiality": 0,
+      "title": "Capitol Hill apartment",
+      "subtitle": "Denver, CO",
+      "description": "Fourth-floor walk-up. I hauled my violin and twelve boxes up those stairs by myself.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2018-02-01",
+      "endPrecision": 0,
+      "end": "2020-06-30",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bbf0-7da6-bdba-a6cb3b5e672e"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c011-7ccd-83f7-e4718a65c93b",
+      "confidentiality": 0,
+      "title": "ICU nurse",
+      "subtitle": "Front Range Regional, Denver",
+      "description": "Medical ICU. Took the job thinking I'd stay a year.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2018-02-05",
+      "endPrecision": 0,
+      "end": "2022-07-29",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bc27-7824-9920-c43a95548273"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c2ad-7446-88ac-39880e7879cd",
+      "confidentiality": 0,
+      "title": "Denver running club",
+      "subtitle": "Tuesday track, Saturday long runs",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "2018-03-01",
+      "endPrecision": 2,
+      "end": "2022-07-31",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bc7b-7186-93d6-e6e84f9f8f4b"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c32b-753a-9a78-15948e47bdf2",
+      "confidentiality": 0,
+      "title": "Old-time jam",
+      "subtitle": "Tuesday nights, Denver",
+      "description": "I switched from violin to fiddle, which is the same instrument played with less vibrato and more beer.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "2018-04-01",
+      "endPrecision": 0,
+      "end": "2020-03-10",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bc83-7aa7-ac5c-af99cb7589f5"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c0d8-7f2c-8a53-b3abcdb14bd0",
+      "confidentiality": 0,
+      "title": "RN license",
+      "subtitle": "Colorado, multistate",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2018-04-01",
+      "endPrecision": 0,
+      "end": "2024-01-18",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bc45-77df-8781-33208c8c662b"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c293-7ca6-ac36-4e758e0dcd4e",
+      "confidentiality": 0,
+      "title": "Bolder Boulder",
+      "subtitle": "10K",
+      "description": "Fifty thousand people, and somebody on Folsom Street handing out bacon.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2018-05-28",
+      "endPrecision": 0,
+      "end": "2018-05-28",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bc7b-7186-93d6-e6e84f9f8f4b"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-be41-72d6-b0fd-672effe79873",
+      "confidentiality": 0,
+      "title": "Jonah",
+      "subtitle": "Dating",
+      "description": "Met at a Tuesday-night old-time jam in Denver. He plays banjo badly and admits it, which I found charming.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2018-09-11",
+      "endPrecision": 0,
+      "end": "2021-09-24",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bbd0-75dc-a17f-76ff154fc542"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c537-738e-9325-17dccb04c2bb",
+      "confidentiality": 0,
+      "title": "Clínica Esperanza",
+      "subtitle": "Free clinic, Denver",
+      "description": "Saturday mornings: triage, interpreting, and handing out a lot of blood-pressure cuffs.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "2019-01-01",
+      "endPrecision": 2,
+      "end": "2022-06-30",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bcea-7018-bd2f-5697e7a459e6"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c50b-7e60-b986-3efc9c7ea45f",
+      "confidentiality": 0,
+      "title": "The bomb cyclone",
+      "subtitle": "Stuck at the hospital",
+      "description": "",
+      "url": "https://en.wikipedia.org/wiki/March_2019_North_American_blizzard",
+      "urlDescription": "March 2019 North American blizzard",
+      "imageName": "",
+      "narrativeName": "the-bomb-cyclone.md",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2019-03-13",
+      "endPrecision": 0,
+      "end": "2019-03-15",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bbab-7287-a2db-9437e6279ef0",
+        "01a26b0c-bc27-7824-9920-c43a95548273"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c203-708e-ba18-d1f6e84ac70a",
+      "confidentiality": 0,
+      "title": "LASIK",
+      "subtitle": "",
+      "description": "Best money I ever spent. No more digging for a dropped contact in the ER at 3 a.m.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2019-03-15",
+      "endPrecision": 0,
+      "end": "2019-03-15",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bc63-7db1-845b-3e5ea8f28312"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c4ad-789a-b8a9-bc0370b29adb",
+      "confidentiality": 0,
+      "title": "Speeding ticket",
+      "subtitle": "US-285, Fairplay",
+      "description": "Small mountain towns post 35 and mean it.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2019-07-04",
+      "endPrecision": 0,
+      "end": "2019-07-04",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bcc2-7d2c-a4a6-b92cea8ea4c5"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c151-7c00-952b-149a1f8b809f",
+      "confidentiality": 0,
+      "title": "CCRN",
+      "subtitle": "Critical care certification",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2019-10-18",
+      "endPrecision": 2,
+      "end": "2025-10-31",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bc45-77df-8781-33208c8c662b"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c2ba-7ce0-aef6-4bc2b9b0e179",
+      "confidentiality": 0,
+      "title": "Denver Marathon",
+      "subtitle": "First full marathon",
+      "description": "4:11:38. Never again, I said. Then I signed up for another.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2019-10-20",
+      "endPrecision": 0,
+      "end": "2019-10-20",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bc7b-7186-93d6-e6e84f9f8f4b"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c02c-7283-a861-73315d0f5e5c",
+      "confidentiality": 0,
+      "title": "The COVID surge",
+      "subtitle": "Medical ICU",
+      "description": "We converted the step-down unit and the PACU, and I worked thirteen-hour shifts in the same N95 for a week at a time.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "the-covid-surge.md",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2020-03-16",
+      "endPrecision": 0,
+      "end": "2020-06-30",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bc27-7824-9920-c43a95548273"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c41b-74eb-9d7e-f4aa55037d4d",
+      "confidentiality": 0,
+      "title": "Juniper",
+      "subtitle": "Heeler mix",
+      "description": "Pandemic dog. Herds Rosa, the cat next door, and occasionally Jonah.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2020-05-16",
+      "endPrecision": 0,
+      "end": "9999-12-31",
+      "indefinite": true,
+      "categoryIds": [
+        "01a26b0c-bcb7-7605-97c6-e9c610ee7cdc"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-bf12-7444-be16-cb5c9476dd56",
+      "confidentiality": 0,
+      "title": "Highlands duplex",
+      "subtitle": "Denver, CO",
+      "description": "Moved in with Jonah, and Juniper too, a month later.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2020-07-01",
+      "endPrecision": 0,
+      "end": "2022-08-12",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bbf0-7da6-bdba-a6cb3b5e672e"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c22f-7848-bff7-defa469f617e",
+      "confidentiality": 3,
+      "title": "Therapy",
+      "subtitle": "",
+      "description": "Mostly about the spring of 2020. It helped.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "2020-09-01",
+      "endPrecision": 2,
+      "end": "2022-03-31",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bc63-7db1-845b-3e5ea8f28312"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c21c-79b8-8506-fec3241fc75a",
+      "confidentiality": 0,
+      "title": "COVID",
+      "subtitle": "Probably caught at work",
+      "description": "Ten days of fever and no sense of smell. Coffee tasted like wet cardboard until February.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2020-11-28",
+      "endPrecision": 0,
+      "end": "2020-12-09",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bc63-7db1-845b-3e5ea8f28312"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-bfa1-73f7-9977-020fd3d7a433",
+      "confidentiality": 0,
+      "title": "Graduate school",
+      "subtitle": "MSN, Family Nurse Practitioner",
+      "description": "Online and part-time while working ICU shifts. Took a semester off when Rosa was born and finished with a four-month-old on my lap during my capstone defense.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2021-01-11",
+      "endPrecision": 0,
+      "end": "2023-12-15",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bc12-7607-9197-5effeac0b34e"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c55b-794f-800b-5aa41ac7fb73",
+      "confidentiality": 0,
+      "title": "Vaccine clinics",
+      "subtitle": "Weld and Larimer counties",
+      "description": "Weekend pop-up clinics at churches and feed stores.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "2021-02-01",
+      "endPrecision": 2,
+      "end": "2021-08-31",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bcea-7018-bd2f-5697e7a459e6"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-bd99-7b29-84c5-054a3fa8fc38",
+      "confidentiality": 0,
+      "title": "Wedding",
+      "subtitle": "Chautauqua Park, Boulder",
+      "description": "Small: sixty people, a taco truck and a bluegrass trio. My old jam friends played us out. It rained for exactly the length of the ceremony.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2021-09-25",
+      "endPrecision": 0,
+      "end": "2021-09-25",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bbcd-79de-8a9b-c33ea37e3254",
+        "01a26b0c-bbd0-75dc-a17f-76ff154fc542"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-be4c-716d-9143-69638c13efcc",
+      "confidentiality": 0,
+      "title": "Married to Jonah",
+      "subtitle": "",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2021-09-25",
+      "endPrecision": 0,
+      "end": "9999-12-31",
+      "indefinite": true,
+      "categoryIds": [
+        "01a26b0c-bbd0-75dc-a17f-76ff154fc542"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c3c7-7c4d-9679-5d486340996e",
+      "confidentiality": 0,
+      "title": "Honeymoon",
+      "subtitle": "Lisbon and Porto",
+      "description": "Pastéis de nata twice a day. We walked fourteen miles on the first day and had to sit out the second.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2021-09-28",
+      "endPrecision": 0,
+      "end": "2021-10-09",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bca9-7bce-b879-54edc4a14d57",
+        "01a26b0c-bbd0-75dc-a17f-76ff154fc542"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c245-792d-bd18-d22c96a9a00c",
+      "confidentiality": 0,
+      "title": "Pregnant with Rosa",
+      "subtitle": "",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2022-07-20",
+      "endPrecision": 0,
+      "end": "2023-04-11",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bc63-7db1-845b-3e5ea8f28312",
+        "01a26b0c-bbcd-79de-8a9b-c33ea37e3254"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-bf28-750f-ad9c-e06cb831b0d8",
+      "confidentiality": 0,
+      "title": "House on Mathews Street",
+      "subtitle": "Fort Collins, CO",
+      "description": "1950s ranch with a big cottonwood and a basement that floods about once every other spring.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2022-08-13",
+      "endPrecision": 0,
+      "end": "9999-12-31",
+      "indefinite": true,
+      "categoryIds": [
+        "01a26b0c-bbf0-7da6-bdba-a6cb3b5e672e"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c03c-737d-80aa-69b753dd6681",
+      "confidentiality": 0,
+      "title": "Per diem ICU",
+      "subtitle": "Fort Collins",
+      "description": "Two shifts a month to keep my hands in while finishing school.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "2022-09-01",
+      "endPrecision": 2,
+      "end": "2024-01-31",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bc27-7824-9920-c43a95548273"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c4d2-78ff-809c-2326b48b9a63",
+      "confidentiality": 0,
+      "title": "2023 Toyota RAV4 Hybrid",
+      "subtitle": "Family car",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "2023-02-01",
+      "endPrecision": 2,
+      "end": "9999-12-31",
+      "indefinite": true,
+      "categoryIds": [
+        "01a26b0c-bcc2-7d2c-a4a6-b92cea8ea4c5"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-bdb6-7a91-b23c-ab96675abddf",
+      "confidentiality": 0,
+      "title": "Rosa born",
+      "subtitle": "Poudre Valley Hospital",
+      "description": "7 lbs 0 oz, after a 31-hour labor that I would describe, professionally, as suboptimal. Named for Jonah's grandmother and mine.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2023-04-11",
+      "endPrecision": 0,
+      "end": "2023-04-11",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bbcd-79de-8a9b-c33ea37e3254"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c53b-7be9-a1a6-5a12f19ba83a",
+      "confidentiality": 0,
+      "title": "Race medical tent",
+      "subtitle": "Colorado Marathon",
+      "description": "Every May. Mostly blisters, a few cases of hyponatremia, and one proposal at the finish line that went well.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "2023-05-01",
+      "endPrecision": 2,
+      "end": "9999-12-31",
+      "indefinite": true,
+      "categoryIds": [
+        "01a26b0c-bcea-7018-bd2f-5697e7a459e6",
+        "01a26b0c-bc7b-7186-93d6-e6e84f9f8f4b"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c33a-7bcd-a6b5-b19a2322a6d4",
+      "confidentiality": 0,
+      "title": "Porch jam",
+      "subtitle": "Fort Collins",
+      "description": "A few neighbors on the first Sunday of every month, weather permitting. Rosa plays a shaker very loudly.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "2023-06-01",
+      "endPrecision": 2,
+      "end": "9999-12-31",
+      "indefinite": true,
+      "categoryIds": [
+        "01a26b0c-bc83-7aa7-ac5c-af99cb7589f5"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c2da-787d-a4f4-602c47a087b0",
+      "confidentiality": 0,
+      "title": "Couch to 5K, again",
+      "subtitle": "Postpartum",
+      "description": "Pushing a jogging stroller up a hill with a ten-week-old in it is humbling.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 2,
+      "start": "2023-07-01",
+      "endPrecision": 2,
+      "end": "2023-09-30",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bc7b-7186-93d6-e6e84f9f8f4b"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c16f-7554-9a5a-f0c452f90ed9",
+      "confidentiality": 0,
+      "title": "FNP-BC",
+      "subtitle": "Board certified, family nurse practitioner",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2024-01-19",
+      "endPrecision": 0,
+      "end": "9999-12-31",
+      "indefinite": true,
+      "categoryIds": [
+        "01a26b0c-bc45-77df-8781-33208c8c662b"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c189-7763-a7d6-59bac157b014",
+      "confidentiality": 0,
+      "title": "APRN license",
+      "subtitle": "Colorado, prescriptive authority",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2024-01-19",
+      "endPrecision": 0,
+      "end": "9999-12-31",
+      "indefinite": true,
+      "categoryIds": [
+        "01a26b0c-bc45-77df-8781-33208c8c662b"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c061-7e84-b5ad-5e234a74f3c3",
+      "confidentiality": 0,
+      "title": "Family nurse practitioner",
+      "subtitle": "Cache la Poudre Family Health",
+      "description": "Bilingual primary care clinic. I see a lot of kids, a lot of farmworkers, and the same diabetic patients every three months, and I love it.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2024-02-05",
+      "endPrecision": 0,
+      "end": "9999-12-31",
+      "indefinite": true,
+      "categoryIds": [
+        "01a26b0c-bc27-7824-9920-c43a95548273"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c300-7cc4-bc9c-69954d37ac41",
+      "confidentiality": 0,
+      "title": "Horsetooth Half",
+      "subtitle": "Fort Collins",
+      "description": "2:09:02, with a hill at mile two that I will never forgive.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2024-04-14",
+      "endPrecision": 0,
+      "end": "2024-04-14",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bc7b-7186-93d6-e6e84f9f8f4b"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c51a-7d4d-b02d-e0fed4acfc30",
+      "confidentiality": 0,
+      "title": "Juniper and the ring",
+      "subtitle": "",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "juniper-and-the-ring.md",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2024-06-08",
+      "endPrecision": 0,
+      "end": "2024-06-08",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bbab-7287-a2db-9437e6279ef0",
+        "01a26b0c-bcb7-7605-97c6-e9c610ee7cdc"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-bdc5-7d7d-9a3c-25da35da98b6",
+      "confidentiality": 0,
+      "title": "Mateo's wedding",
+      "subtitle": "Tubac",
+      "description": "I gave a toast in two languages, and both halves made Mom cry.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2025-05-17",
+      "endPrecision": 0,
+      "end": "2025-05-17",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bbcd-79de-8a9b-c33ea37e3254"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c3d5-7794-8ed5-5bd3c2fc9ae8",
+      "confidentiality": 0,
+      "title": "Oaxaca",
+      "subtitle": "Día de Muertos",
+      "description": "Built an ofrenda for Abuela Lupe in a rented house. Rosa slept through every parade.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2025-10-29",
+      "endPrecision": 0,
+      "end": "2025-11-04",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bca9-7bce-b879-54edc4a14d57",
+        "01a26b0c-bbcd-79de-8a9b-c33ea37e3254"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-c263-7963-a1aa-a40d39de955f",
+      "confidentiality": 0,
+      "title": "Pregnant",
+      "subtitle": "Second time around",
+      "description": "",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 1,
+      "startPrecision": 0,
+      "start": "2026-06-27",
+      "endPrecision": 0,
+      "end": "2027-03-20",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bc63-7db1-845b-3e5ea8f28312",
+        "01a26b0c-bbcd-79de-8a9b-c33ea37e3254"
+      ]
+    },
+    {
+      "episodeId": "01a26b0c-bdcd-75cf-b00a-e2da15b7c0d6",
+      "confidentiality": 0,
+      "title": "Baby #2 due",
+      "subtitle": "A boy, we think",
+      "description": "Rosa has already announced that he will sleep in her room and that she will name him \"Bluey.\" Negotiations continue.",
+      "url": "",
+      "urlDescription": "",
+      "imageName": "",
+      "narrativeName": "",
+      "episodeType": 0,
+      "startPrecision": 0,
+      "start": "2027-03-20",
+      "endPrecision": 0,
+      "end": "2027-03-20",
+      "indefinite": false,
+      "categoryIds": [
+        "01a26b0c-bbcd-79de-8a9b-c33ea37e3254"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "categoryId": "01a26b0c-bbab-7287-a2db-9437e6279ef0",
+      "title": "Stories",
+      "subtitle": "The ones I tell at parties",
+      "description": "",
+      "confidentiality": 2,
+      "sortOrder": 0,
+      "icon": "message-circle",
+      "color": "#64748b"
+    },
+    {
+      "categoryId": "01a26b0c-bbcd-79de-8a9b-c33ea37e3254",
+      "title": "Family",
+      "subtitle": "Births, weddings, losses",
+      "description": "",
+      "confidentiality": 1,
+      "sortOrder": 1,
+      "icon": "users",
+      "color": "#b45309"
+    },
+    {
+      "categoryId": "01a26b0c-bbd0-75dc-a17f-76ff154fc542",
+      "title": "Relationships",
+      "subtitle": "",
+      "description": "",
+      "confidentiality": 3,
+      "sortOrder": 2,
+      "icon": "heart",
+      "color": "#be185d"
+    },
+    {
+      "categoryId": "01a26b0c-bbf0-7da6-bdba-a6cb3b5e672e",
+      "title": "Home",
+      "subtitle": "Every address, including the thirteen-week ones",
+      "description": "",
+      "confidentiality": 2,
+      "sortOrder": 3,
+      "icon": "house",
+      "color": "#0d9488"
+    },
+    {
+      "categoryId": "01a26b0c-bc12-7607-9197-5effeac0b34e",
+      "title": "School",
+      "subtitle": "",
+      "description": "",
+      "confidentiality": 1,
+      "sortOrder": 4,
+      "icon": "graduation-cap",
+      "color": "#4d7c0f"
+    },
+    {
+      "categoryId": "01a26b0c-bc27-7824-9920-c43a95548273",
+      "title": "Work",
+      "subtitle": "Nursing, and everything before it",
+      "description": "",
+      "confidentiality": 1,
+      "sortOrder": 5,
+      "icon": "briefcase-medical",
+      "color": "#1d4ed8"
+    },
+    {
+      "categoryId": "01a26b0c-bc45-77df-8781-33208c8c662b",
+      "title": "Licenses & Certifications",
+      "subtitle": "",
+      "description": "If it has an expiration date and a continuing-education requirement, it goes here.",
+      "confidentiality": 1,
+      "sortOrder": 6,
+      "icon": "id-card",
+      "color": "#0284c7"
+    },
+    {
+      "categoryId": "01a26b0c-bc63-7db1-845b-3e5ea8f28312",
+      "title": "Health",
+      "subtitle": "",
+      "description": "",
+      "confidentiality": 3,
+      "sortOrder": 7,
+      "icon": "heart-pulse",
+      "color": "#e11d48"
+    },
+    {
+      "categoryId": "01a26b0c-bc7b-7186-93d6-e6e84f9f8f4b",
+      "title": "Running",
+      "subtitle": "Races and the training in between",
+      "description": "",
+      "confidentiality": 1,
+      "sortOrder": 8,
+      "icon": "footprints",
+      "color": "#ea580c"
+    },
+    {
+      "categoryId": "01a26b0c-bc83-7aa7-ac5c-af99cb7589f5",
+      "title": "Music",
+      "subtitle": "Violin, then fiddle, same instrument",
+      "description": "",
+      "confidentiality": 1,
+      "sortOrder": 9,
+      "icon": "music",
+      "color": "#7c3aed"
+    },
+    {
+      "categoryId": "01a26b0c-bca9-7bce-b879-54edc4a14d57",
+      "title": "Travel",
+      "subtitle": "",
+      "description": "",
+      "confidentiality": 2,
+      "sortOrder": 10,
+      "icon": "luggage",
+      "color": "#0891b2"
+    },
+    {
+      "categoryId": "01a26b0c-bcb7-7605-97c6-e9c610ee7cdc",
+      "title": "Pets",
+      "subtitle": "",
+      "description": "",
+      "confidentiality": 2,
+      "sortOrder": 11,
+      "icon": "paw-print",
+      "color": "#a16207"
+    },
+    {
+      "categoryId": "01a26b0c-bcc2-7d2c-a4a6-b92cea8ea4c5",
+      "title": "Cars",
+      "subtitle": "And the tickets",
+      "description": "",
+      "confidentiality": 2,
+      "sortOrder": 12,
+      "icon": "car-front",
+      "color": "#475569"
+    },
+    {
+      "categoryId": "01a26b0c-bcea-7018-bd2f-5697e7a459e6",
+      "title": "Volunteering",
+      "subtitle": "",
+      "description": "",
+      "confidentiality": 1,
+      "sortOrder": 13,
+      "icon": "hand-heart",
+      "color": "#65a30d"
+    }
+  ]
+}

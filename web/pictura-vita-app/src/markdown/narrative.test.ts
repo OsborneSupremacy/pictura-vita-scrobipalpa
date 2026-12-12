@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { countWords, renderNarrative } from './narrative';
 
-const TIMELINE = '01979e65-0ab5-7a48-85d5-968f1be9f671';
+const TIMELINE = '01a266c4-6c1a-76fc-ab7a-94ed7fff6c74';
 
 const render = (markdown: string, availableImages: readonly string[] = ['kalamazoo-house.jpg', 'scan.webp']) =>
   renderNarrative(markdown, { timelineId: TIMELINE, availableImages });
